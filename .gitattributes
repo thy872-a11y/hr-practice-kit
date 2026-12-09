@@ -1,0 +1,3 @@
+# 统一换行
+*.md text eol=lf
+*.py text eol=lf
