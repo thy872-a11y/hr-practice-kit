@@ -1,0 +1,20 @@
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器
+.obsidian/
+.vscode/
+*.swp
+
+# 临时文件
+*.tmp
+~
+_wc_t*.md
+
+# 个人/敏感数据（绝不入库）
+*.xlsx
+!templates/**/*.xlsx
+员工名单*
+薪资明细*
