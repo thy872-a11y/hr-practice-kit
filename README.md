@@ -31,7 +31,7 @@
 
 > M9「行业案例与杂项」（226 篇）是观察与随笔，不产出模板，只提供索引与正文。
 
-正文入口：[notes/README.md](notes/README.md)。在线阅读版在飞书知识库：<https://my.feishu.cn/wiki/OWf4whZgPi8PvGkkKqIc2EmOnFh>（同一份内容的两个入口：仓库可离线读、可 fork 改；飞书可手机上翻、可评论）。
+正文入口：[notes/README.md](notes/README.md)。在线阅读版在飞书知识库：<https://my.feishu.cn/wiki/WKZYwOX8Hibv0AkkUIPcxjhKnsg>（同一份内容的两个入口：仓库可离线读、可 fork 改；飞书可手机上翻、可评论）。
 
 ## 三种典型用法
 
