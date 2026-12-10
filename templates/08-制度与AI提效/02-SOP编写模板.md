@@ -1,9 +1,11 @@
 ---
 module: 制度与AI提效
+pillar: [COE, SSC]
 type: 流程
 scene: 把重复做的事写成标准流程，让新人能照着做、结果可复现
 level: 进阶
 updated: 2026-12
+
 ---
 
 # SOP 编写模板
