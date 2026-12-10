@@ -6,6 +6,7 @@ title: "初创公司慎用PIP"
 date: 2024-04-11
 type: 图文笔记
 module: M3
+pillar: [HRBP, COE]
 node: "入职必签文件清单"
 chars: 2148
 url: https://www.douyin.com/video/7356552033870155044
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M3
   - "入职必签文件清单"
+  - 模块/入职与用工合规
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/J6hhwuh37izgtFk9NsecS40CnVf"
 ---
 

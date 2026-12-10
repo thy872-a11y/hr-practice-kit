@@ -6,6 +6,7 @@ title: "HR诊断业务的五类问题"
 date: 2025-06-08
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 585
 url: https://www.douyin.com/video/7513091065092590886
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/B1Smw5tmIiHsI2k0HaCcxSU7n8b"
 ---
 

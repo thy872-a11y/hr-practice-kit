@@ -6,6 +6,7 @@ title: "用知识库代替PPT培训"
 date: 2024-09-01
 type: 口播视频
 module: M6
+pillar: [SSC, COE]
 node: "培训体系与内容设计"
 chars: 599
 url: https://www.douyin.com/video/7409587920589409551
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M6
   - "培训体系与内容设计"
+  - 模块/培训与人才发展
+  - 三支柱/SSC
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/SyszwKeFciwMf2k2596ccpHZnyg"
 ---
 

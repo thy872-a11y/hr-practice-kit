@@ -6,6 +6,7 @@ title: "专家级HRBP面试六类题"
 date: 2026-08-13
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "职级职等设计"
 chars: 515
 url: https://www.douyin.com/video/7673473591031139593
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "职级职等设计"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/TcwewhU4ki2ITekr5AxczVCynig"
 ---
 

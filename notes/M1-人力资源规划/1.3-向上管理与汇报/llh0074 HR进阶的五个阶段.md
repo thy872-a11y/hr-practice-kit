@@ -6,6 +6,7 @@ title: "HR进阶的五个阶段"
 date: 2026-04-28
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "入职新公司摸底四件事"
 chars: 345
 url: https://www.douyin.com/video/7633714254071336255
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "入职新公司摸底四件事"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/JKMlwZPABi9YymkSjTVc41iwnph"
 ---
 

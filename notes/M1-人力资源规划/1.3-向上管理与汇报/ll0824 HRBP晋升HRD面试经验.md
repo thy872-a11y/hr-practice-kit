@@ -6,6 +6,7 @@ title: "HRBP晋升HRD面试经验"
 date: 2024-07-31
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "编制、饱和度与人效"
 chars: 390
 url: https://www.douyin.com/video/7397619731131337993
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "编制、饱和度与人效"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/EGKTwEKooiKlGCkgCGRcHUPRnQv"
 ---
 

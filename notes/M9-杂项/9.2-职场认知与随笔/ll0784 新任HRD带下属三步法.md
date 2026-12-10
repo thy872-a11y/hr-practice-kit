@@ -6,6 +6,7 @@ title: "新任HRD带下属三步法"
 date: 2024-09-27
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 533
 url: https://www.douyin.com/video/7419127419170327846
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Nx2OwbJpkiGyY9kZnj1c7XmgnZg"
 ---
 

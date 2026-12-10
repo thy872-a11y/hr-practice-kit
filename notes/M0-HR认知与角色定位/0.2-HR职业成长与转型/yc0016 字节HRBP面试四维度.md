@@ -6,6 +6,7 @@ title: "字节HRBP面试四维度"
 date: 2026-09-24
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 553
 url: https://www.douyin.com/video/7688772998706334995
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/GcZHwXfBaiqOV2ksEXqc2yR3npe"
 ---
 

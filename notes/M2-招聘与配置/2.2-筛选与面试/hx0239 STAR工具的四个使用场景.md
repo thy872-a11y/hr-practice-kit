@@ -6,6 +6,7 @@ title: "STAR 工具的四个使用场景"
 date: 2026-10-22
 type: 口播转写
 module: M2
+pillar: [HRBP, SSC]
 node: "面试方法论"
 chars: 3572
 url: https://www.bilibili.com/video/BV1ivnm6jEx3?p=79
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/RylbwLy7ziYFkskaSKEc6iyRnve"
 ---
 

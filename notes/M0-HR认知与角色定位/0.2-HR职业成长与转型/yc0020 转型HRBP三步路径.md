@@ -6,6 +6,7 @@ title: "转型HRBP三步路径"
 date: 2026-09-14
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 442
 url: https://www.douyin.com/video/7685344585538686235
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Uo3QwUB2DiDN7hkTV9UcZ71fnih"
 ---
 

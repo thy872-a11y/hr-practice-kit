@@ -6,6 +6,7 @@ title: "HR的定位是团队利益最大化"
 date: 2025-05-28
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 536
 url: https://www.douyin.com/video/7509450894166084904
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/JqyGwpVcFigJoVk63w1culSrnNd"
 ---
 

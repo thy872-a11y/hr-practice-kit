@@ -6,6 +6,7 @@ title: "五道面试题测HRD水平"
 date: 2026-04-27
 type: 图文笔记
 module: M3
+pillar: [SSC]
 node: "工资计算实务"
 chars: 1544
 url: https://www.douyin.com/video/7633247015618579775
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M3
   - "工资计算实务"
+  - 模块/入职与用工合规
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/UecMwBP8piE0CUk1bceciosandg"
 ---
 

@@ -6,6 +6,7 @@ title: "销售HRBP与研发HRBP怎么选"
 date: 2025-08-09
 type: 口播视频
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 902
 url: https://www.douyin.com/video/7536197111550889274
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "未归类"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LJrvwCJOEi4pdbk46c3cRxyznNg"
 ---
 

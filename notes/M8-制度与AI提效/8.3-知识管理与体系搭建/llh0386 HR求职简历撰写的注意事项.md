@@ -6,6 +6,7 @@ title: "HR求职简历撰写的注意事项"
 date: 2024-09-24
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 502
 url: https://www.douyin.com/video/7418214301032402210
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/IZDMw7NPCiKWTCkAaUycCyGFnxu"
 ---
 

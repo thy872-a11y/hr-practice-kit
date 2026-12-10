@@ -6,6 +6,7 @@ title: "AI时代HR的四项能力"
 date: 2026-04-03
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 320
 url: https://www.douyin.com/video/7624491094721481994
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/MGZtw68abiaYQ4kCVT2cGmzbnie"
 ---
 

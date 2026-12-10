@@ -6,6 +6,7 @@ title: "HR员工谈话六步法"
 date: 2025-11-29
 type: 图文笔记
 module: M2
+pillar: [SSC, HRBP]
 node: "渠道与招聘提效"
 chars: 727
 url: https://www.douyin.com/video/7578108031318215977
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "渠道与招聘提效"
+  - 模块/招聘与配置
+  - 三支柱/SSC
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/ZGK6wSgNliLEOOk5PbCcEFnmngg"
 ---
 

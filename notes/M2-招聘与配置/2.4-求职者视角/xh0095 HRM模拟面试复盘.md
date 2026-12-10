@@ -6,6 +6,7 @@ title: "HRM模拟面试复盘"
 date: 2026-04-24
 type: 口播转写
 module: M2
+pillar: [HRBP]
 node: "识人杂谈与学历选择"
 chars: 534
 url: https://www.douyin.com/video/7632256556143506859
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "识人杂谈与学历选择"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Q0WKwgZVdiyUjZk4lw5caiNpnpc"
 ---
 

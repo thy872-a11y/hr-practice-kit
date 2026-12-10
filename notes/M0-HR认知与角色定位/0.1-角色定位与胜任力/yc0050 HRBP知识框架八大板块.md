@@ -6,6 +6,7 @@ title: "HRBP知识框架八大板块"
 date: 2026-05-30
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "职业规划与模块选择"
 chars: 531
 url: https://www.douyin.com/video/7645634468274933002
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "职业规划与模块选择"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/B5rGwkVrXidrZIkqk0DcfzBZngf"
 ---
 

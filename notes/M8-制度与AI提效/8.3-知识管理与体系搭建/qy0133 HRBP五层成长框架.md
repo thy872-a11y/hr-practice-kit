@@ -6,6 +6,7 @@ title: "HRBP五层成长框架"
 date: 2026-07-08
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "HR 知识库与网络存储"
 chars: 363
 url: https://www.douyin.com/video/7660110465208621055
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/GfFEwluTwiwf4QkNiLzcgtQ4ncw"
 ---
 

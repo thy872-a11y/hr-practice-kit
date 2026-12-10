@@ -6,6 +6,7 @@ title: "HRBP从0做人才盘点流程"
 date: 2026-09-09
 type: 图文笔记
 module: M6
+pillar: [COE, HRBP]
 node: "带教与新人培养"
 chars: 328
 url: https://www.douyin.com/video/7683460922773474594
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M6
   - "带教与新人培养"
+  - 模块/培训与人才发展
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/OlCjwAjzMis5NOki7zNctwW9nqf"
 ---
 

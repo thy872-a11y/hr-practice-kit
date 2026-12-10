@@ -6,6 +6,7 @@ title: "四类AI工具在HR工作中的用法"
 date: 2026-06-17
 type: 口播视频
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 1334
 url: https://www.douyin.com/video/7651951037054311345
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/Bg7MwNTtKifhaZkqVOFcHaTKnfb"
 ---
 

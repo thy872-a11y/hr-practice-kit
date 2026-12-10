@@ -6,6 +6,7 @@ title: "toB销售与后端工程师怎么面"
 date: 2026-03-18
 type: 口播视频
 module: M2
+pillar: [HRBP, SSC]
 node: "简历与应聘登记表"
 chars: 2545
 url: https://www.douyin.com/video/7618227266817163889
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "简历与应聘登记表"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/C8dowoq2ti66n1k4em2c2IB5nyg"
 ---
 

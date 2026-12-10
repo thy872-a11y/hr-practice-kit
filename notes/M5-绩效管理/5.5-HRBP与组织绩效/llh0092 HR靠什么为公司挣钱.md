@@ -6,6 +6,7 @@ title: "HR靠什么为公司挣钱"
 date: 2026-03-20
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 187
 url: https://www.douyin.com/video/7619296923211664675
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RWG1wl1TsiWHMykTRRncg8PXnEe"
 ---
 

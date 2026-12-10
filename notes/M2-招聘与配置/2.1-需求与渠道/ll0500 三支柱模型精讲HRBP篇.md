@@ -6,6 +6,7 @@ title: "三支柱模型精讲HRBP篇"
 date: 2025-07-25
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "简历与应聘登记表"
 chars: 1620
 url: https://www.douyin.com/video/7530795050247261450
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "简历与应聘登记表"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/JQv3wrg0liwGLIk3SW6cERXDnDc"
 ---
 

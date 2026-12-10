@@ -6,6 +6,7 @@ title: "提高培训ROI的三个明确"
 date: 2025-03-04
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 537
 url: https://www.douyin.com/video/7477895474641456435
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/W7jwwVOOtibkklkLVGEcfJxNnsq"
 ---
 

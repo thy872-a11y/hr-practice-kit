@@ -6,6 +6,7 @@ title: "HRBP新团队开局先融入再改革"
 date: 2026-10-29
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "员工责任心与机制"
 chars: 338
 url: https://www.douyin.com/video/7702017985111739699
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "员工责任心与机制"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/K9qcwXQmliq1bwkEPaxcNtmXnKb"
 ---
 

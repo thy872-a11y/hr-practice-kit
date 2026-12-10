@@ -6,6 +6,7 @@ title: "HRBP导师任职履历"
 date: 2026-01-23
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 107
 url: https://www.douyin.com/video/7598481402154166442
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RgiowL1QjieRsekpkd3cPSxpnLd"
 ---
 

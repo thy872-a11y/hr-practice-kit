@@ -6,6 +6,7 @@ title: "HR新入职的十步工作法"
 date: 2025-09-26
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 450
 url: https://www.douyin.com/video/7554320256559287606
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LrxGwO2Foix2PTkCrEtcRhsknPb"
 ---
 

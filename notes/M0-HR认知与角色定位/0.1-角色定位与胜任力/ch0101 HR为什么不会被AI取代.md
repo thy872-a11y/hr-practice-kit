@@ -6,6 +6,7 @@ title: "HR为什么不会被AI取代"
 date: 2024-04-20
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 2210
 url: https://www.douyin.com/video/7359774390986247478
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/TBjAw1kqkiT2QFktr1zciR9ynSh"
 ---
 

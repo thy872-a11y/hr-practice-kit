@@ -6,6 +6,7 @@ title: "老板面试HRD的八个方面"
 date: 2026-11-15
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "编制、饱和度与人效"
 chars: 1508
 url: https://www.douyin.com/video/7708372109982888954
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "编制、饱和度与人效"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/FQdWw5QXriC6eakqZjScvDQUn4f"
 ---
 

@@ -6,6 +6,7 @@ title: "岗位说明书是HR的地基"
 date: 2026-09-24
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "人才画像刻画"
 chars: 186
 url: https://www.douyin.com/video/7689030246246386984
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "人才画像刻画"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/E78nw9q34i3qO3kQFency5QsnUQ"
 ---
 

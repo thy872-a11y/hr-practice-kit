@@ -6,6 +6,7 @@ title: "初创HRD要拿下总助岗位"
 date: 2026-04-08
 type: 口播视频
 module: M0
+pillar: [COE, HRBP]
 node: "人力管理的本质与权力来源"
 chars: 1007
 url: https://www.douyin.com/video/7626052975790846577
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "人力管理的本质与权力来源"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Lu01wsRCmi66E2kIaRVcjqvRnYg"
 ---
 

@@ -6,6 +6,7 @@ title: "BEI面试三类关键信息"
 date: 2025-05-08
 type: 口播转写
 module: M2
+pillar: [HRBP, SSC]
 node: "面试方法论"
 chars: 1167
 url: https://www.douyin.com/video/7502058031641169187
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/Lz2Ow46bvimtJIkQvAocTftQnQe"
 ---
 

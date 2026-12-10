@@ -6,6 +6,7 @@ title: "两个offer怎么选辅导"
 date: 2025-10-23
 type: 口播转写
 module: M7
+pillar: [HRBP]
 node: "同事关系与情绪"
 chars: 7888
 url: https://www.douyin.com/video/7564245009684352265
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "同事关系与情绪"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/I8L1waKVxikzYiktLsYcYyWbnGd"
 ---
 

@@ -6,6 +6,7 @@ title: "HR职位晋升与薪资数据"
 date: 2025-11-09
 type: 图文笔记
 module: M3
+pillar: [SSC, COE]
 node: "工资计算实务"
 chars: 1497
 url: https://www.douyin.com/video/7570211783881821474
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M3
   - "工资计算实务"
+  - 模块/入职与用工合规
+  - 三支柱/SSC
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/OT2NwdSjli425hkywd5csn1MnnB"
 ---
 

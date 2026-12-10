@@ -6,6 +6,7 @@ title: "HR必备的学习能力"
 date: 2024-07-28
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "人力规划先行"
 chars: 424
 url: https://www.douyin.com/video/7396365830222630144
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/DbRtw5Z3viLpaVkII2FcWku2nvg"
 ---
 

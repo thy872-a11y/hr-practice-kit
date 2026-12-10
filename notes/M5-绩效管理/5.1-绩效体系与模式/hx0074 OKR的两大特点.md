@@ -6,6 +6,7 @@ title: "OKR的两大特点"
 date: 2026-06-16
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "指标设计与目标管理"
 chars: 5057
 url: https://www.bilibili.com/video/BV1Tgju6LEPh?p=74
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/OrBUwFcEniA1WNk8R4ockolanVb"
 ---
 

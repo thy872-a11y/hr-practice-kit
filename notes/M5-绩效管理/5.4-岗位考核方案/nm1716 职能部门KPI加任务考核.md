@@ -6,6 +6,7 @@ title: "职能部门KPI加任务考核"
 date: 2021-09-01
 type: 口播转写
 module: M5
+pillar: [COE, HRBP]
 node: "绩效落地前提与误区"
 chars: 2270
 url: https://www.douyin.com/video/7002955422403431714
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/BcRywmfUFiguxxkFrewcOzejnXe"
 ---
 

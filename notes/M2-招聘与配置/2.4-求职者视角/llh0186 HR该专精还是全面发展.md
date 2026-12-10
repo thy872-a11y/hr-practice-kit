@@ -6,6 +6,7 @@ title: "HR该专精还是全面发展"
 date: 2025-09-05
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "人力规划先行"
 chars: 456
 url: https://www.douyin.com/video/7546535571351555378
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/AkDRw3jy3iI6PKkKhnhcj8Xjnab"
 ---
 

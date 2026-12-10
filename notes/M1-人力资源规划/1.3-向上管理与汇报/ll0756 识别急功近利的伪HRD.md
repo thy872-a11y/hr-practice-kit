@@ -6,6 +6,7 @@ title: "识别急功近利的伪HRD"
 date: 2024-11-07
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "入职新公司摸底四件事"
 chars: 1045
 url: https://www.douyin.com/video/7434363948608146715
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "入职新公司摸底四件事"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/AOQLwSZoeijq5LkjNKqcKvE0nLe"
 ---
 

@@ -6,6 +6,7 @@ title: "KSF薪酬全绩效模式详解"
 date: 2024-04-30
 type: 口播转写
 module: M2
+pillar: [SSC, HRBP]
 node: "面试方法论"
 chars: 7607
 url: https://www.bilibili.com/video/BV1BJ4m1n79M
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/SSC
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/WdTHwIeohiUJTckdg9UcuZtBnte"
 ---
 

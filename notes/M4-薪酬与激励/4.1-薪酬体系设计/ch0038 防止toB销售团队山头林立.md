@@ -6,6 +6,7 @@ title: "防止toB销售团队山头林立"
 date: 2024-03-12
 type: 图文笔记
 module: M4
+pillar: [COE]
 node: "薪酬体系搭建总思路"
 chars: 904
 url: https://www.douyin.com/video/7345271202585251098
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M4
   - "薪酬体系搭建总思路"
+  - 模块/薪酬与激励
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/TMNDwQgdfiJ9yTkhZ5CczPxknYb"
 ---
 

@@ -6,6 +6,7 @@ title: "OKR强调结果更管过程"
 date: 2025-06-02
 type: 图文笔记
 module: M7
+pillar: [HRBP, COE]
 node: "沟通逻辑与模板"
 chars: 514
 url: https://www.douyin.com/video/7511239002331172146
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/VJLfwSR7tiQr7tkzeeacqEptncg"
 ---
 

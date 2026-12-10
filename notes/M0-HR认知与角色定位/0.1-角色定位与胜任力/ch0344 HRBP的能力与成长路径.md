@@ -6,6 +6,7 @@ title: "HRBP的能力与成长路径"
 date: 2025-02-11
 type: 口播视频
 module: M0
+pillar: [COE, HRBP]
 node: "制度观与管理观"
 chars: 871
 url: https://www.douyin.com/video/7469768131142044986
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "制度观与管理观"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Olh0wYsymiL8uWkWTf7coRXInph"
 ---
 

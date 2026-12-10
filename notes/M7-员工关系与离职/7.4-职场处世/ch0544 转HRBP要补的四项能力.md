@@ -6,6 +6,7 @@ title: "转HRBP要补的四项能力"
 date: 2025-10-20
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "员工责任心与机制"
 chars: 1678
 url: https://www.douyin.com/video/7562914071160491323
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "员工责任心与机制"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/GECDwiv9tiwCMykvsOacLk04nP6"
 ---
 

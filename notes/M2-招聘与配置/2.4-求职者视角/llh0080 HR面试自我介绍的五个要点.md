@@ -6,6 +6,7 @@ title: "HR面试自我介绍的五个要点"
 date: 2026-04-18
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "简历与应聘登记表"
 chars: 388
 url: https://www.douyin.com/video/7629656857862245672
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "简历与应聘登记表"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/HVTJwXTLCiUu76kOLaUch2FMnFg"
 ---
 

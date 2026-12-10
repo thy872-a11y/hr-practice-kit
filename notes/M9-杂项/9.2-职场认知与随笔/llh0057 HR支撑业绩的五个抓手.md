@@ -6,6 +6,7 @@ title: "HR支撑业绩的五个抓手"
 date: 2026-06-07
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: "综合"
 chars: 318
 url: https://www.douyin.com/video/7648490635271359771
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "综合"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/IyrjwEdxXi7i6kkeiLUcACf1nCh"
 ---
 

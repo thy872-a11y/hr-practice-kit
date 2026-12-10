@@ -6,6 +6,7 @@ title: "HR写简历前的三步梳理"
 date: 2026-03-06
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 352
 url: https://www.douyin.com/video/7614083030038236466
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/EibTwrKH9iMG1vku3OAc1wOtnJe"
 ---
 

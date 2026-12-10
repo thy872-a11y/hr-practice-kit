@@ -6,6 +6,7 @@ title: "HR专业技能的三个层次"
 date: 2026-11-21
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "组织与部门岗位设置"
 chars: 339
 url: https://www.douyin.com/video/7710557798685347099
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Q0MqwmqetivYEYkWy0Ocy5NNnah"
 ---
 

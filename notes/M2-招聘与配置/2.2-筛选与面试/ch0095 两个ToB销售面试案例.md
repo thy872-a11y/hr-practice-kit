@@ -6,6 +6,7 @@ title: "两个ToB销售面试案例"
 date: 2024-04-15
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "面试方法论"
 chars: 1967
 url: https://www.douyin.com/video/7358082839352479012
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/GlwPw0qnsi6OkakaE74cf2AJnmg"
 ---
 

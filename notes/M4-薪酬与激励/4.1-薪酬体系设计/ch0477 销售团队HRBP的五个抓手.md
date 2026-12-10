@@ -6,6 +6,7 @@ title: "销售团队HRBP的五个抓手"
 date: 2025-08-10
 type: 图文笔记
 module: M4
+pillar: [COE]
 node: "薪酬体系搭建总思路"
 chars: 2025
 url: https://www.douyin.com/video/7536609982332128570
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M4
   - "薪酬体系搭建总思路"
+  - 模块/薪酬与激励
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/PoB7w1F91itEcgk9FBLcuy5OnDd"
 ---
 

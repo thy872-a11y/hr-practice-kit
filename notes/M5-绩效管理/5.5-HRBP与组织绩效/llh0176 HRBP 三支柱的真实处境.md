@@ -6,6 +6,7 @@ title: "HRBP 三支柱的真实处境"
 date: 2025-09-24
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 918
 url: https://www.douyin.com/video/7553563330208681279
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/AOfHwF4eIiw5jykJqcicKVJfnoc"
 ---
 

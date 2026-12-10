@@ -6,6 +6,7 @@ title: "HR用AI的四步提问法"
 date: 2026-01-12
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "指标设计与目标管理"
 chars: 738
 url: https://www.douyin.com/video/7594439528731987227
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/BatAwyfkli1sUQkMU9RcShm4n5c"
 ---
 

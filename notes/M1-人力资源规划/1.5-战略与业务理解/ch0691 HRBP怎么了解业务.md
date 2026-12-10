@@ -6,6 +6,7 @@ title: "HRBP怎么了解业务"
 date: 2026-04-09
 type: 图文笔记
 module: M1
+pillar: [HRBP, COE]
 node: "组织与部门岗位设置"
 chars: 1656
 url: https://www.douyin.com/video/7626415337776792561
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/A02BwZumjiwceukGGcdcIs2ynOc"
 ---
 

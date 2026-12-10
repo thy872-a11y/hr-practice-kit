@@ -6,6 +6,7 @@ title: "知识库和NAS的三个用法"
 date: 2024-11-28
 type: 口播视频
 module: M8
+pillar: [COE]
 node: "HR 知识库与网络存储"
 chars: 1215
 url: https://www.douyin.com/video/7442207089268755770
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/HT2OwXJxPiAQMpkLgtHcTWann9c"
 ---
 

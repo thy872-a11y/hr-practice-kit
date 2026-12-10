@@ -6,6 +6,7 @@ title: "定KPI的四维框架"
 date: 2026-04-16
 type: 口播转写
 module: M1
+pillar: [HRBP, COE]
 node: "组织与部门岗位设置"
 chars: 269
 url: https://www.douyin.com/video/7629025342547578118
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Oj17wZeCxirq1SkgdvrczGMvnDh"
 ---
 

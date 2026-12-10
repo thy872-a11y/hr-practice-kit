@@ -6,6 +6,7 @@ title: "AI时代HR的底层思考"
 date: 2025-04-09
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 1511
 url: https://www.douyin.com/video/7490900210541972793
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/OcEpwclToi2U5Gkdq6tcKpzondd"
 ---
 

@@ -6,6 +6,7 @@ title: "WorkBuddy存放文档的五种位置"
 date: 2026-08-14
 type: 口播视频
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 898
 url: https://www.douyin.com/video/7673481212174292593
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/SfZGwQoCqiI4t0kaQLbcqGQCnHh"
 ---
 

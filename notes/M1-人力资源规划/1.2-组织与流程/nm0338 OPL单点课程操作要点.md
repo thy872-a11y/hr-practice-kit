@@ -6,6 +6,7 @@ title: "OPL单点课程操作要点"
 date: 2025-04-23
 type: 口播转写
 module: M1
+pillar: [COE]
 node: "岗位职责梳理"
 chars: 993
 url: https://www.douyin.com/video/7496487479302802727
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/DwERwlgJHis5q5ky7b6cDISDnwg"
 ---
 

@@ -6,6 +6,7 @@ title: "生产经理KSF双向考核方案"
 date: 2026-03-06
 type: 图文笔记
 module: M5
+pillar: [COE, HRBP]
 node: "指标设计与目标管理"
 chars: 279
 url: https://www.douyin.com/video/7613960254572793107
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/CFDKwKk4Fiy8qwky7A6cvd3enUf"
 ---
 

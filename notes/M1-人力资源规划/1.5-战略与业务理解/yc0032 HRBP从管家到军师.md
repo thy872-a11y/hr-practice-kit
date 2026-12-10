@@ -6,6 +6,7 @@ title: "HRBP从管家到军师"
 date: 2026-08-13
 type: 口播转写
 module: M1
+pillar: [HRBP, COE]
 node: "岗位职责梳理"
 chars: 1523
 url: https://www.douyin.com/video/7673149399878892111
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/PU78wt27oijdSLkwDdvc56EYnzf"
 ---
 

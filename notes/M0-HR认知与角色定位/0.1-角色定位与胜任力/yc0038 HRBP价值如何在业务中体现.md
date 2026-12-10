@@ -6,6 +6,7 @@ title: "HRBP价值如何在业务中体现"
 date: 2026-07-22
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 399
 url: https://www.douyin.com/video/7665315607419620650
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/VIF5w7rbHiHLNmkGMhpcgMiznVb"
 ---
 

@@ -6,6 +6,7 @@ title: "HR职业发展的必备素质"
 date: 2026-02-19
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 217
 url: https://www.douyin.com/video/7608182898734255379
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/HWV4wAYfaiXPRjkVgg8cH3Ccn3c"
 ---
 

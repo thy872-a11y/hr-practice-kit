@@ -6,6 +6,7 @@ title: "HR服务业务的员工关系技能"
 date: 2026-04-12
 type: 图文笔记
 module: M1
+pillar: [HRBP, COE]
 node: "组织与部门岗位设置"
 chars: 322
 url: https://www.douyin.com/video/7627765138442947878
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/YjdpwYKKeid5mTkeINQcK5ZQncE"
 ---
 

@@ -6,6 +6,7 @@ title: "HR员工谈话的九条原则"
 date: 2026-02-09
 type: 图文笔记
 module: M1
+pillar: [COE]
 node: "战略理解与价值链"
 chars: 272
 url: https://www.douyin.com/video/7604764065788874010
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Ie6YwVJ6Ai9pq1kMU9ucXHZvnJd"
 ---
 

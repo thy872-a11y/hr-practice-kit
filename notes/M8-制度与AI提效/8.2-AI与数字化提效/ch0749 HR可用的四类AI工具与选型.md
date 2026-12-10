@@ -6,6 +6,7 @@ title: "HR可用的四类AI工具与选型"
 date: 2026-06-16
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 2094
 url: https://www.douyin.com/video/7651625556139702970
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/QoKDwPniiij8gPkxUUNcdO8YnLc"
 ---
 

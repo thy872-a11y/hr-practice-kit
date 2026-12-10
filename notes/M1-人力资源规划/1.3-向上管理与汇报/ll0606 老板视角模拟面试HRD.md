@@ -6,6 +6,7 @@ title: "老板视角模拟面试HRD"
 date: 2025-04-14
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "组织与部门岗位设置"
 chars: 2157
 url: https://www.douyin.com/video/7493005064081001768
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Y70MwqoBIiEMeUkrmgYcJeEgncb"
 ---
 

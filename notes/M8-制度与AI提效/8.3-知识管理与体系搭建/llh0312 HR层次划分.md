@@ -6,6 +6,7 @@ title: "HR层次划分"
 date: 2024-12-31
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 650
 url: https://www.douyin.com/video/7454526996765347099
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/SMNHw6DL2indhsk0pzOc3lQPnAh"
 ---
 

@@ -6,6 +6,7 @@ title: "高阶HR的八种思维模式"
 date: 2025-12-23
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 464
 url: https://www.douyin.com/video/7587004580018343178
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/FT23wJGPbiA365kdBJRcdUxCnXb"
 ---
 

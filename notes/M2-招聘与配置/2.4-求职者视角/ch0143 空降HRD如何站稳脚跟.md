@@ -6,6 +6,7 @@ title: "空降HRD如何站稳脚跟"
 date: 2024-05-14
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "渠道与招聘提效"
 chars: 2383
 url: https://www.douyin.com/video/7368791300423814439
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "渠道与招聘提效"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/ERXJw8Cn8iT0Ezk2fL9ceIsLnue"
 ---
 

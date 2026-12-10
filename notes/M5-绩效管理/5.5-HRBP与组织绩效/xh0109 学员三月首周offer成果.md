@@ -6,6 +6,7 @@ title: "学员三月首周offer成果"
 date: 2026-03-20
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "绩效面谈与结果应用"
 chars: 63
 url: https://www.douyin.com/video/7619213960990015140
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效面谈与结果应用"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/TeFpwCODiiAiffkf6bScu87NnWg"
 ---
 

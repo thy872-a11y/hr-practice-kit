@@ -6,6 +6,7 @@ title: "HR服务业务的招聘培训技能"
 date: 2026-04-08
 type: 图文笔记
 module: M3
+pillar: [SSC]
 node: "入职必签文件清单"
 chars: 322
 url: https://www.douyin.com/video/7626327665502440739
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M3
   - "入职必签文件清单"
+  - 模块/入职与用工合规
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/Ab21wdI21im5VFk1kEBcOMzjnbf"
 ---
 

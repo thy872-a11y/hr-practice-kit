@@ -6,6 +6,7 @@ title: "HR哪类工作最值钱"
 date: 2025-11-07
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "常用表格与设计思路"
 chars: 298
 url: https://www.douyin.com/video/7569941548167761194
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/REOWwyxE9in3QUkijjbcsDaxnuz"
 ---
 

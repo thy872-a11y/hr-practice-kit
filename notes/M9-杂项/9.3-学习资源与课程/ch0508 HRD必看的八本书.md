@@ -6,6 +6,7 @@ title: "HRD必看的八本书"
 date: 2025-09-09
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 374
 url: https://www.douyin.com/video/7547988819179031868
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "未归类"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RYjbwCQ5hi72wvknRCxcbxHMnXg"
 ---
 

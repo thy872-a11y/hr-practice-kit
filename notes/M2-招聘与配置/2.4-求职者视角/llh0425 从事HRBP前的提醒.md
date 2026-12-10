@@ -6,6 +6,7 @@ title: "从事HRBP前的提醒"
 date: 2024-07-08
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "人力规划先行"
 chars: 431
 url: https://www.douyin.com/video/7389165903952252212
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Blfuwb7hdidaklkt3rncEv8Vnsf"
 ---
 

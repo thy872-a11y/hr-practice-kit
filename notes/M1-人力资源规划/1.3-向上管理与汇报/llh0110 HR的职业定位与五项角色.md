@@ -6,6 +6,7 @@ title: "HR的职业定位与五项角色"
 date: 2026-02-07
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 358
 url: https://www.douyin.com/video/7603998423343172904
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/QsgawmDooi0k5WkM3Qvc4yObnPd"
 ---
 

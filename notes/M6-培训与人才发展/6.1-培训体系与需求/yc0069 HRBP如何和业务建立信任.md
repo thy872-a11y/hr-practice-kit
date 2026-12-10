@@ -6,6 +6,7 @@ title: "HRBP如何和业务建立信任"
 date: 2026-02-28
 type: 图文笔记
 module: M6
+pillar: [COE, HRBP]
 node: "晋升与胜任力"
 chars: 364
 url: https://www.douyin.com/video/7611853217407814953
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M6
   - "晋升与胜任力"
+  - 模块/培训与人才发展
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Mjg7wo5wWilEWCkKrhRc67denbh"
 ---
 

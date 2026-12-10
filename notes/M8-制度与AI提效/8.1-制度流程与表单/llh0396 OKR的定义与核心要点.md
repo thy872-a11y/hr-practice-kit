@@ -6,6 +6,7 @@ title: "OKR的定义与核心要点"
 date: 2024-09-08
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 442
 url: https://www.douyin.com/video/7411800758535949602
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/TlROwiXWGiBFUUktrHzcop2znJd"
 ---
 

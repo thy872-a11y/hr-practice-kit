@@ -6,6 +6,7 @@ title: "OKR计划表四原则"
 date: 2026-05-27
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 149
 url: https://www.douyin.com/video/7644562846176578850
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/HDu5wO5WyiT5pckNjTYcsol7ngh"
 ---
 

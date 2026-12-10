@@ -6,6 +6,7 @@ title: "业绩预测的HRD面试答法"
 date: 2023-07-12
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "识人杂谈与学历选择"
 chars: 697
 url: https://www.douyin.com/video/7254860709165583616
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "识人杂谈与学历选择"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/HdRKw5dIJirkzSktMTNcftA5nkh"
 ---
 

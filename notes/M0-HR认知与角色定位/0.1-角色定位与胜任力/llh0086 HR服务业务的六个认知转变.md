@@ -6,6 +6,7 @@ title: "HR服务业务的六个认知转变"
 date: 2026-04-05
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 811
 url: https://www.douyin.com/video/7625208333175180595
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RAfswurb6i1fnrk6bdWcam5Fneb"
 ---
 

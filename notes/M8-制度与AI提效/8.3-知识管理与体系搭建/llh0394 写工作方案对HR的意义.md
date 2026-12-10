@@ -6,6 +6,7 @@ title: "写工作方案对HR的意义"
 date: 2024-09-11
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 446
 url: https://www.douyin.com/video/7413303382779219219
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/ZB4lwsuiuiXCr1kysy3cZBXDnab"
 ---
 

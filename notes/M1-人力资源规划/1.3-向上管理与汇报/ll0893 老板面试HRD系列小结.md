@@ -6,6 +6,7 @@ title: "老板面试HRD系列小结"
 date: 2024-04-29
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "编制、饱和度与人效"
 chars: 90
 url: https://www.douyin.com/video/7363162735024147748
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "编制、饱和度与人效"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/YyMHwWt3WionTvkT4hjcOAQ8nLe"
 ---
 

@@ -6,6 +6,7 @@ title: "STAR员工访谈追问法"
 date: 2024-10-26
 type: 口播转写
 module: M2
+pillar: [HRBP, SSC]
 node: "面试方法论"
 chars: 714
 url: https://www.bilibili.com/video/BV1ooyBYWEzi
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/C1zww6FAYiRZizk2lmacnQrkn8g"
 ---
 

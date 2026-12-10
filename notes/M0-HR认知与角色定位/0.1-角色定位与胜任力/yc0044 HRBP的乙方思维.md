@@ -6,6 +6,7 @@ title: "HRBP的乙方思维"
 date: 2026-06-22
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 491
 url: https://www.douyin.com/video/7653883674923977999
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/O1pOwbWf5iioXdk8DvmcpBWKnFg"
 ---
 

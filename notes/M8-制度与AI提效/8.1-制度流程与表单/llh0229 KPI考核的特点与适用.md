@@ -6,6 +6,7 @@ title: "KPI考核的特点与适用"
 date: 2025-05-30
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 586
 url: https://www.douyin.com/video/7510239870560898339
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/KSCXwn6l3iibxdkeOBbch5cNnln"
 ---
 

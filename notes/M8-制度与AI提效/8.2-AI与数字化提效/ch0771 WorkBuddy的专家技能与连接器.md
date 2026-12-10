@@ -6,6 +6,7 @@ title: "WorkBuddy的专家技能与连接器"
 date: 2026-07-09
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 784
 url: https://www.douyin.com/video/7660122610756577125
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/UrtJwQ37Yimkqhk2VkIcxjBHngb"
 ---
 

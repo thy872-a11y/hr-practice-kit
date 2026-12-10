@@ -6,6 +6,7 @@ title: "HR的五个价值维度"
 date: 2025-02-27
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 521
 url: https://www.douyin.com/video/7476060109655919911
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/O8xtwmXiKiVwI5kUnRfcAF7UnWg"
 ---
 

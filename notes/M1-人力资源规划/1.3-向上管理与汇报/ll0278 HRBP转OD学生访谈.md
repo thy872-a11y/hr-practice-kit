@@ -6,6 +6,7 @@ title: "HRBP转OD学生访谈"
 date: 2026-03-26
 type: 口播转写
 module: M1
+pillar: [HRBP]
 node: "岗位职责梳理"
 chars: 4370
 url: https://www.douyin.com/video/7621360037641997583
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Fu8IwGAkOiCnUmkk17xc9f2cn3f"
 ---
 

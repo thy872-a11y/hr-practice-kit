@@ -6,6 +6,7 @@ title: "HRBP面试复盘与员工优化"
 date: 2026-04-15
 type: 口播转写
 module: M2
+pillar: [HRBP]
 node: "识人杂谈与学历选择"
 chars: 399
 url: https://www.douyin.com/video/7628822523572672427
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "识人杂谈与学历选择"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/QjAMwF0ZSiWYYuk3sl3cOmhbnWg"
 ---
 

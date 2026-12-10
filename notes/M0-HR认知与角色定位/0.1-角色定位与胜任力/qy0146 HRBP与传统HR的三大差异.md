@@ -6,6 +6,7 @@ title: "HRBP与传统HR的三大差异"
 date: 2026-06-25
 type: 口播转写
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 670
 url: https://www.douyin.com/video/7654505238753302726
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/W1nrwOGbaiy7gBkH7PGcQw9rn7c"
 ---
 

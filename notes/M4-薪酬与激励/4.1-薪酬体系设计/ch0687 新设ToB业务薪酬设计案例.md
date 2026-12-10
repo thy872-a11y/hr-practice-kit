@@ -6,6 +6,7 @@ title: "新设ToB业务薪酬设计案例"
 date: 2026-04-06
 type: 图文笔记
 module: M4
+pillar: [COE]
 node: "薪酬调研与数学规律"
 chars: 2378
 url: https://www.douyin.com/video/7625294052406030065
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M4
   - "薪酬调研与数学规律"
+  - 模块/薪酬与激励
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/CHBwwRrYki9tYvkvaGVcmWZmnIg"
 ---
 

@@ -6,6 +6,7 @@ title: "HR求职前的六项准备"
 date: 2025-08-06
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 406
 url: https://www.douyin.com/video/7535405069781486882
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/RLsPwGi6Wi6Q5mkrKKicr09enZg"
 ---
 

@@ -6,6 +6,7 @@ title: "OKR执行复盘五维度"
 date: 2026-05-28
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 216
 url: https://www.douyin.com/video/7644940562717478159
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/PMOjwXoCPiS4J1k5TKzcx4wQnSh"
 ---
 

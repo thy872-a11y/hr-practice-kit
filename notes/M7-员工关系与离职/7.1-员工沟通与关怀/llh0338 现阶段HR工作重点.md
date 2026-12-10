@@ -6,6 +6,7 @@ title: "现阶段HR工作重点"
 date: 2024-11-26
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 474
 url: https://www.douyin.com/video/7441538391805627682
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RKgzw60eyiD89jkfqJBcM3AAnZe"
 ---
 

@@ -6,6 +6,7 @@ title: "BLM战略调研规划表"
 date: 2025-04-17
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "HR 知识库与网络存储"
 chars: 155
 url: https://www.douyin.com/video/7494074251419372834
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/XaNdwIkU2izphbkKPGrcYkxvnIf"
 ---
 

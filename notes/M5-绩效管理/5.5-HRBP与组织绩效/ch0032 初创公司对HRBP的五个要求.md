@@ -6,6 +6,7 @@ title: "初创公司对HRBP的五个要求"
 date: 2024-03-09
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "绩效落地前提与误区"
 chars: 2258
 url: https://www.douyin.com/video/7344212293078600987
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/IfJ8wFeL5i7efuk0IiecDCsunhc"
 ---
 

@@ -6,6 +6,7 @@ title: "销售团队HRBP的核心能力"
 date: 2026-01-04
 type: 口播视频
 module: M5
+pillar: [HRBP]
 node: "绩效落地前提与误区"
 chars: 1872
 url: https://www.douyin.com/video/7591155549904851185
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Rh2TwcH0tiqk3xk3hljcy8irnxh"
 ---
 

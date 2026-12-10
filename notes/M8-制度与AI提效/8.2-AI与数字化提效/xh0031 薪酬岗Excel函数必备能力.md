@@ -6,6 +6,7 @@ title: "薪酬岗Excel函数必备能力"
 date: 2026-09-16
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 211
 url: https://www.douyin.com/video/7685956466129341722
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/EqlCwnUd3iGWWrk7WlicrqUBnue"
 ---
 

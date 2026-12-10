@@ -6,6 +6,7 @@ title: "空降HR第一阶段摸底"
 date: 2024-05-04
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "人力规划先行"
 chars: 615
 url: https://www.douyin.com/video/7363568418374585609
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/BsKjwKvk4itrhMkHsXPcZv2Jnkf"
 ---
 

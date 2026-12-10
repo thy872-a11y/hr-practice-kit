@@ -6,6 +6,7 @@ title: "培训体系PDCA循环"
 date: 2026-10-30
 type: 图文笔记
 module: M6
+pillar: [COE, HRBP]
 node: "培训体系与内容设计"
 chars: 115
 url: https://www.douyin.com/video/7702428417203060923
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M6
   - "培训体系与内容设计"
+  - 模块/培训与人才发展
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/YCHrwlS2oitbaMkyjuTccUeVn8d"
 ---
 

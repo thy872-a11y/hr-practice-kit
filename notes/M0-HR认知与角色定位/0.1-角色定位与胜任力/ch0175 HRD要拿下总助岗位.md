@@ -6,6 +6,7 @@ title: "HRD要拿下总助岗位"
 date: 2024-06-13
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 716
 url: https://www.douyin.com/video/7379772116947848511
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/YFjnwT8sTinrXmkJlcDc2lpKnmc"
 ---
 

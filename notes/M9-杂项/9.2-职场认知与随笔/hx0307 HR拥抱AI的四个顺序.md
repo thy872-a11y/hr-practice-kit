@@ -6,6 +6,7 @@ title: "HR拥抱AI的四个顺序"
 date: 2026-10-28
 type: 口播转写
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 2981
 url: https://www.bilibili.com/video/BV1pyxL6UEUJ?p=6
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/X9SUwyWfai1zeUkCcuucgEfRnzh"
 ---
 

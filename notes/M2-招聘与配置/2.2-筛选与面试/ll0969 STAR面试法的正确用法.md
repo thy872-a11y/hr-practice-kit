@@ -6,6 +6,7 @@ title: "STAR面试法的正确用法"
 date: 2023-11-15
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "面试方法论"
 chars: 867
 url: https://www.douyin.com/video/7301156738194001152
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/JowYw6aEzifG8Ik4fWcc3QuXnmf"
 ---
 
