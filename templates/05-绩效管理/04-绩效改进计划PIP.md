@@ -1,9 +1,11 @@
 ---
 module: 绩效管理
+pillar: [HRBP, COE]
 type: 表单
 scene: 员工绩效不达标，需要给一段有期限、可衡量的改进机会
 level: 进阶
 updated: 2026-12
+
 ---
 
 # 绩效改进计划 PIP

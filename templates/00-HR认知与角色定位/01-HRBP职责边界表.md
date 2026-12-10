@@ -1,9 +1,11 @@
 ---
 module: HR认知与角色定位
+pillar: [COE, HRBP]
 type: 表单
 scene: 三支柱落地、HRBP 与 SSC/COE 分工划线、业务部门抱怨「HR 什么都管又什么都不管」
 level: 进阶
 updated: 2026-12
+
 ---
 
 # HRBP 职责边界表

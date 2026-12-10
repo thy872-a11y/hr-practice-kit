@@ -1,9 +1,11 @@
 ---
 module: 招聘与配置
+pillar: [SSC]
 type: 清单
 scene: 决定录用后，从审批到候选人报到之间的所有核对动作
 level: 入门
 updated: 2026-12
+
 ---
 
 # offer 审批与发放核对表
