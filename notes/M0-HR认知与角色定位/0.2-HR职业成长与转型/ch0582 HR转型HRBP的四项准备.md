@@ -6,6 +6,7 @@ title: "HR转型HRBP的四项准备"
 date: 2025-12-09
 type: 口播视频
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 942
 url: https://www.douyin.com/video/7581462796094672177
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/WikmwYfZbiM7ghk4sWIcMcFKnHg"
 ---
 

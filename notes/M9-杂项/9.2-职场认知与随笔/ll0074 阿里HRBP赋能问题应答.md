@@ -6,6 +6,7 @@ title: "阿里HRBP赋能问题应答"
 date: 2026-09-10
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 167
 url: https://www.douyin.com/video/7683702365202943282
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/P2uvwT7Ngi8a94kbYQ5c5dRNnnh"
 ---
 

@@ -6,6 +6,7 @@ title: "HRBP和普通HR的三点区别"
 date: 2025-05-11
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 1326
 url: https://www.douyin.com/video/7502833475888647481
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/GdkzwcBDYi71t0kZXVbcZxAInYb"
 ---
 

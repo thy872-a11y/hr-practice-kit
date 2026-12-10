@@ -6,6 +6,7 @@ title: "KPI指标提炼三步法"
 date: 2025-10-07
 type: 口播转写
 module: M7
+pillar: [HRBP, COE]
 node: "沟通逻辑与模板"
 chars: 691
 url: https://www.douyin.com/video/7558469914034441508
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/MQOwwwfKZiO4CDkENFYcHkYUnDR"
 ---
 

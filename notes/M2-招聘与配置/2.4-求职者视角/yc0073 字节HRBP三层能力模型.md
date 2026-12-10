@@ -6,6 +6,7 @@ title: "字节HRBP三层能力模型"
 date: 2026-02-08
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "人力规划先行"
 chars: 548
 url: https://www.douyin.com/video/7604431718048730411
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/ZROWw5I8ZijbXYkpsu8ceI3Cnbf"
 ---
 

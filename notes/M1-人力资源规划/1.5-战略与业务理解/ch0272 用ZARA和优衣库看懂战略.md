@@ -6,6 +6,7 @@ title: "用ZARA和优衣库看懂战略"
 date: 2024-11-26
 type: 口播视频
 module: M1
+pillar: [HRBP, COE]
 node: "战略理解与价值链"
 chars: 1102
 url: https://www.douyin.com/video/7441145273478335804
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/RaZpwjRupiLJp7kZ0FbcVou9nm2"
 ---
 

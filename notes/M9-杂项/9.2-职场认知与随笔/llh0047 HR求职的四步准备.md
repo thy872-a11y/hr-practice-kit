@@ -6,6 +6,7 @@ title: "HR求职的四步准备"
 date: 2026-07-01
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: "综合"
 chars: 143
 url: https://www.douyin.com/video/7657497604359540009
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "综合"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Ca5uwkBCFiHRxykhfwNcz6Nnn9f"
 ---
 

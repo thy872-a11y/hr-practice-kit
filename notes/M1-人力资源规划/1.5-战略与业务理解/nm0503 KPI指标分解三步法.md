@@ -6,6 +6,7 @@ title: "KPI指标分解三步法"
 date: 2024-10-23
 type: 口播转写
 module: M1
+pillar: [HRBP, COE]
 node: "岗位职责梳理"
 chars: 647
 url: https://www.douyin.com/video/7428944958779968820
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/KUSnwQsMpirAunk2k89cZVDinbd"
 ---
 

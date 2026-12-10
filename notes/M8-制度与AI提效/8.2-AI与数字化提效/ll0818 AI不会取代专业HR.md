@@ -6,6 +6,7 @@ title: "AI不会取代专业HR"
 date: 2024-08-07
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "常用表格与设计思路"
 chars: 795
 url: https://www.douyin.com/video/7400217185987169573
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/F26hwt9aiiYu8JkQoVnc5IpvnFf"
 ---
 

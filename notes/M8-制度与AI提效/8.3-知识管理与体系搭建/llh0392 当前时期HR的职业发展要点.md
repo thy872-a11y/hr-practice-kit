@@ -6,6 +6,7 @@ title: "当前时期HR的职业发展要点"
 date: 2024-09-16
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 489
 url: https://www.douyin.com/video/7414902084492938522
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/J48swaTkPiH3f6kEvyKcqsUPnHe"
 ---
 

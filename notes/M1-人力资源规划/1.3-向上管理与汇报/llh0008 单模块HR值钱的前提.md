@@ -6,6 +6,7 @@ title: "单模块HR值钱的前提"
 date: 2026-11-07
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "组织与部门岗位设置"
 chars: 421
 url: https://www.douyin.com/video/7705360330733456682
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/XCZ3wfmkniscSJkTRTqcbRp6npg"
 ---
 

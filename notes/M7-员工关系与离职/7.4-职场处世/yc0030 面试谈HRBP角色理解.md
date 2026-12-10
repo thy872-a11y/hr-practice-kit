@@ -6,6 +6,7 @@ title: "面试谈HRBP角色理解"
 date: 2026-08-16
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 596
 url: https://www.douyin.com/video/7674596445659467018
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Yd03wmCUIimlMkkDChpcR4Ywnsb"
 ---
 

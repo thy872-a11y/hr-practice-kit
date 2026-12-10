@@ -6,6 +6,7 @@ title: "大厂HRBP二面扣分点"
 date: 2026-10-10
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 184
 url: https://www.douyin.com/video/7695067306426141995
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RM6DwpVqHiZ4olkS72Fc2qtSnzd"
 ---
 

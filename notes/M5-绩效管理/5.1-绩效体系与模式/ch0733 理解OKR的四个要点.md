@@ -6,6 +6,7 @@ title: "理解OKR的四个要点"
 date: 2026-06-01
 type: 口播视频
 module: M5
+pillar: [COE]
 node: "指标设计与目标管理"
 chars: 1220
 url: https://www.douyin.com/video/7646333140658836593
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Kul2wXe0ei3mWykVPUocknvmn1f"
 ---
 

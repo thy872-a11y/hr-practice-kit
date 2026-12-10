@@ -6,6 +6,7 @@ title: "HR服务业务的绩效薪酬技能"
 date: 2026-04-10
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "常用表格与设计思路"
 chars: 366
 url: https://www.douyin.com/video/7627089076050545920
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/FvYNwqQoViNhu9kbfyEcfaggndb"
 ---
 

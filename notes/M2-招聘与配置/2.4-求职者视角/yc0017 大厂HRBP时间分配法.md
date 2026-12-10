@@ -6,6 +6,7 @@ title: "大厂HRBP时间分配法"
 date: 2026-09-21
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "人力规划先行"
 chars: 806
 url: https://www.douyin.com/video/7687823869054307584
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LcBMwkOpKiOb1QkDmpccsBwnn49"
 ---
 

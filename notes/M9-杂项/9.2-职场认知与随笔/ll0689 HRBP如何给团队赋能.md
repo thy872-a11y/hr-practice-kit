@@ -6,6 +6,7 @@ title: "HRBP如何给团队赋能"
 date: 2025-01-27
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 1930
 url: https://www.douyin.com/video/7463427634916019483
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LDwpwemX9iPJHxkeTdXcH3CAn1d"
 ---
 

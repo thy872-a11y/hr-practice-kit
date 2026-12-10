@@ -6,6 +6,7 @@ title: "战略拆解提取KPI"
 date: 2024-10-12
 type: 口播转写
 module: M5
+pillar: [COE, HRBP]
 node: "指标设计与目标管理"
 chars: 2720
 url: https://www.douyin.com/video/7424868059686472994
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/YumqwxsQFim0udkiUB7cThcunXb"
 ---
 

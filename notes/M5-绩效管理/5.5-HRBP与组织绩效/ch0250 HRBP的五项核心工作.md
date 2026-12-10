@@ -6,6 +6,7 @@ title: "HRBP的五项核心工作"
 date: 2024-10-06
 type: 口播视频
 module: M5
+pillar: [HRBP]
 node: "绩效本质认知"
 chars: 578
 url: https://www.douyin.com/video/7422489649240722748
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效本质认知"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/ZKguwXI26iIdgNkhoPScn9UMnSe"
 ---
 

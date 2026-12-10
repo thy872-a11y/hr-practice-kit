@@ -6,6 +6,7 @@ title: "无真材实料HRD的偶然性"
 date: 2025-02-24
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "渠道与招聘提效"
 chars: 489
 url: https://www.douyin.com/video/7474844454017387811
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "渠道与招聘提效"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/FkyYwen29iXHlPkb0yecdap2nkb"
 ---
 

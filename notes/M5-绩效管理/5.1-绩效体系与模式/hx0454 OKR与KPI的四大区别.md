@@ -6,6 +6,7 @@ title: "OKR与KPI的四大区别"
 date: 2024-10-27
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "指标设计与目标管理"
 chars: 841
 url: https://www.bilibili.com/video/BV1ERyBYdEiY
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Hqbzw9ZvUieVQQkHCMcctU7Tneg"
 ---
 

@@ -6,6 +6,7 @@ title: "新人HR先用WorkBuddy"
 date: 2026-06-24
 type: 口播视频
 module: M8
+pillar: [COE, SSC]
 node: "HR 知识库与网络存储"
 chars: 902
 url: https://www.douyin.com/video/7654587726634194417
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/W47CwNl2dicbzfkToOFcSNGTnve"
 ---
 

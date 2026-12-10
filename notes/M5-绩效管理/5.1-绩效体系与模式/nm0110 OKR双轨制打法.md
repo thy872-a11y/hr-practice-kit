@@ -6,6 +6,7 @@ title: "OKR双轨制打法"
 date: 2026-05-25
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 406
 url: https://www.douyin.com/video/7643831769023745314
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/VDDUwME9JiESMbkMcXKctLl3n9o"
 ---
 

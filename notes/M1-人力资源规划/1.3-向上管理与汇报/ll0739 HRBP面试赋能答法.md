@@ -6,6 +6,7 @@ title: "HRBP面试赋能答法"
 date: 2024-11-29
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "岗位职责梳理"
 chars: 913
 url: https://www.douyin.com/video/7442522940266089769
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/APXIwoRW0igtUokRL8AcFl2Onvd"
 ---
 

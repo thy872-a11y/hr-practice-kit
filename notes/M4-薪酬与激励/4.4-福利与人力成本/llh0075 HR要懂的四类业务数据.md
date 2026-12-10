@@ -6,6 +6,7 @@ title: "HR要懂的四类业务数据"
 date: 2026-04-28
 type: 图文笔记
 module: M4
+pillar: [COE, SSC]
 node: "薪酬体系搭建总思路"
 chars: 861
 url: https://www.douyin.com/video/7633743887789542656
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M4
   - "薪酬体系搭建总思路"
+  - 模块/薪酬与激励
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/PvymwugzCiN5DzkTYUIchfsIndh"
 ---
 

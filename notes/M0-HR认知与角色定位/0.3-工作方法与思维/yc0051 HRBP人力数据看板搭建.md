@@ -6,6 +6,7 @@ title: "HRBP人力数据看板搭建"
 date: 2026-05-29
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 392
 url: https://www.douyin.com/video/7645007653483089202
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/DT4kw54ofim2Urkheh9cdupznHg"
 ---
 

@@ -6,6 +6,7 @@ title: "HRD面试三个致命题"
 date: 2026-10-28
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "组织与部门岗位设置"
 chars: 142
 url: https://www.douyin.com/video/7701526497160400162
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/V6eowZ5bsiotjLkHoPbctcEenSc"
 ---
 

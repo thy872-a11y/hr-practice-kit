@@ -6,6 +6,7 @@ title: "HR用AI入门必学的九个概念"
 date: 2026-11-01
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "HR 知识库与网络存储"
 chars: 2542
 url: https://www.douyin.com/video/7703173256988009915
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/OT9DwLwymitS30kJW22cxTMCnIZ"
 ---
 

@@ -6,6 +6,7 @@ title: "成为顶尖HRD的第一步"
 date: 2025-11-22
 type: 口播视频
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 777
 url: https://www.douyin.com/video/7575142158567560293
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/EsnEw0oZgid0yzkwHoHcFA15nRd"
 ---
 

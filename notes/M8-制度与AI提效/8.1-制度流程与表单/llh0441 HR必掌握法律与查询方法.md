@@ -6,6 +6,7 @@ title: "HR必掌握法律与查询方法"
 date: 2024-05-19
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "常用表格与设计思路"
 chars: 887
 url: https://www.douyin.com/video/7370223219392941353
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/D8otwrIk9ilJbHkq4gFcb471n8c"
 ---
 

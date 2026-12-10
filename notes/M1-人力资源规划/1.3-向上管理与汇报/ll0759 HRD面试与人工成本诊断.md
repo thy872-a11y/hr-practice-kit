@@ -6,6 +6,7 @@ title: "HRD面试与人工成本诊断"
 date: 2024-11-04
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "编制、饱和度与人效"
 chars: 370
 url: https://www.douyin.com/video/7433243248933522726
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "编制、饱和度与人效"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/FiqPwhprziRlwVk08V8c2Y7pnCe"
 ---
 

@@ -6,6 +6,7 @@ title: "HR了解业务的三个层面"
 date: 2025-10-02
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "常用表格与设计思路"
 chars: 499
 url: https://www.douyin.com/video/7555807288179625243
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/PqcswYH4QitemOkGnNLc2vQince"
 ---
 

@@ -6,6 +6,7 @@ title: "HRBP面试人员优化题答题思路"
 date: 2026-11-25
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 195
 url: https://www.douyin.com/video/7711997259071655195
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/JhEEwg7dqi1uYOkLnOocbsxknFb"
 ---
 

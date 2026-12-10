@@ -6,6 +6,7 @@ title: "HRD面试描述典型一天"
 date: 2024-03-25
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "向上管理与跨部门"
 chars: 738
 url: https://www.douyin.com/video/7349930365076671794
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "向上管理与跨部门"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/OZ70wq1ERi1ooDk7COLchgUhndd"
 ---
 

@@ -6,6 +6,7 @@ title: "HRBP与传统HR六点区别"
 date: 2026-09-30
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 789
 url: https://www.douyin.com/video/7690994290989829385
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/MT8kw2cBUiTtZTkhe7ccDHYHnmd"
 ---
 

@@ -6,6 +6,7 @@ title: "HR职业发展的底层逻辑"
 date: 2026-02-21
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 344
 url: https://www.douyin.com/video/7609291109319085363
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/OX6dwqtURi9L0fkMbIvcSPMInce"
 ---
 

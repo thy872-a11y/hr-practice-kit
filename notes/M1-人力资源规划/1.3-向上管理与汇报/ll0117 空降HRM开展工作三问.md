@@ -6,6 +6,7 @@ title: "空降HRM开展工作三问"
 date: 2026-08-13
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 397
 url: https://www.douyin.com/video/7673327243774414114
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/AJoMwttRuiYN5jk6hjicvSLjnGf"
 ---
 

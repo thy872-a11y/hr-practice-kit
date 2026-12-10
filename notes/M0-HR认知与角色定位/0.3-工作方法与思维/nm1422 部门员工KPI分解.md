@@ -6,6 +6,7 @@ title: "部门员工KPI分解"
 date: 2022-03-27
 type: 口播转写
 module: M0
+pillar: [HRBP]
 node: "人力管理的本质与权力来源"
 chars: 878
 url: https://www.douyin.com/video/7079743667140939048
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "人力管理的本质与权力来源"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/WDExwedBYiU9vpkQNg6cVay3nld"
 ---
 

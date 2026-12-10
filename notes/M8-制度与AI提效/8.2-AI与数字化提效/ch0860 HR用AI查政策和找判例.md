@@ -6,6 +6,7 @@ title: "HR用AI查政策和找判例"
 date: 2026-10-30
 type: 口播视频
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 990
 url: https://www.douyin.com/video/7702444743180265073
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/UcY4wUb6yiBNmRkQngec5ItQndA"
 ---
 

@@ -6,6 +6,7 @@ title: "绩效管理体系的PDCA运作"
 date: 2026-02-09
 type: 口播转写
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 716
 url: https://www.douyin.com/video/7604858922964503818
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/PkoUw2fGXiurrvkHGt0cuG5rneg"
 ---
 

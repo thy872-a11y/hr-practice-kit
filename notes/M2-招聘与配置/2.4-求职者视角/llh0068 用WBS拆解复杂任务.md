@@ -6,6 +6,7 @@ title: "用WBS拆解复杂任务"
 date: 2026-05-10
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "简历与应聘登记表"
 chars: 377
 url: https://www.douyin.com/video/7637547759020657929
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "简历与应聘登记表"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LjPHw8cKniOKhxkeHTQc2DGrnff"
 ---
 

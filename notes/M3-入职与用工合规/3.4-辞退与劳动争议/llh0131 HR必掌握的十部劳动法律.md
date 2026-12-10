@@ -6,6 +6,7 @@ title: "HR必掌握的十部劳动法律"
 date: 2025-12-27
 type: 图文笔记
 module: M3
+pillar: [HRBP, COE]
 node: "试用期管理与录用条件"
 chars: 724
 url: https://www.douyin.com/video/7588331994271059240
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M3
   - "试用期管理与录用条件"
+  - 模块/入职与用工合规
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/JmqCwCItRiMkqykZGmtcWLNrniL"
 ---
 

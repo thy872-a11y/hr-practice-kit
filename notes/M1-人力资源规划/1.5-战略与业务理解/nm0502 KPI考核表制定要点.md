@@ -6,6 +6,7 @@ title: "KPI考核表制定要点"
 date: 2024-10-24
 type: 口播转写
 module: M1
+pillar: [HRBP, COE]
 node: "岗位职责梳理"
 chars: 742
 url: https://www.douyin.com/video/7429321345063718144
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/DogGww1MDiXR5xkHjZFczpFinOh"
 ---
 

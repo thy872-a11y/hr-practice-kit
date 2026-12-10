@@ -6,6 +6,7 @@ title: "HRBP团队赋能面试答案"
 date: 2026-05-15
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 1796
 url: https://www.douyin.com/video/7639937469340765503
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/KoFowtxxdiKJ3kkiY9ncIBWnnKc"
 ---
 

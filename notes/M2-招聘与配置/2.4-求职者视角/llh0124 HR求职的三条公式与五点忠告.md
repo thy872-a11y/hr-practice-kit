@@ -6,6 +6,7 @@ title: "HR求职的三条公式与五点忠告"
 date: 2026-01-10
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "识人杂谈与学历选择"
 chars: 384
 url: https://www.douyin.com/video/7593402057424506175
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "识人杂谈与学历选择"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LlHWwG7mbiC5IAkW7Stc3LS4n8f"
 ---
 

@@ -6,6 +6,7 @@ title: "大杂烩式HRD要不要入职"
 date: 2024-06-01
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "组织与部门岗位设置"
 chars: 170
 url: https://www.douyin.com/video/7374993508089761065
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/E1V7wwTp3inFxgkAta2cayRhnBg"
 ---
 

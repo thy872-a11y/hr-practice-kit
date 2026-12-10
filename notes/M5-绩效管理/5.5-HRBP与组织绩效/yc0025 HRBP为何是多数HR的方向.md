@@ -6,6 +6,7 @@ title: "HRBP为何是多数HR的方向"
 date: 2026-09-02
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 208
 url: https://www.douyin.com/video/7680603739190807848
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Dy7RwQ84eitmnbkCCJYcUgQ6n9g"
 ---
 

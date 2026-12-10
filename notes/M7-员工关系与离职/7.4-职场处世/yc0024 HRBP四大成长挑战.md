@@ -6,6 +6,7 @@ title: "HRBP四大成长挑战"
 date: 2026-09-04
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "员工责任心与机制"
 chars: 530
 url: https://www.douyin.com/video/7681366645511589147
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "员工责任心与机制"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Vh6MwNh8Jio9Lvkj77OcNIZjnme"
 ---
 

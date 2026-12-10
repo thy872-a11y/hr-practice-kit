@@ -6,6 +6,7 @@ title: "高阶HR的差距在哪里"
 date: 2025-09-23
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 348
 url: https://www.douyin.com/video/7553206371320188196
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/EfERwV5qmiduiakwvAQcAMyWntz"
 ---
 

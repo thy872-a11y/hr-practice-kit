@@ -6,6 +6,7 @@ title: "战略HRBP五项能力"
 date: 2026-10-16
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 138
 url: https://www.douyin.com/video/7696929610730048811
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/U0TLwTs87ikJUHkgCKocBvD8nJh"
 ---
 

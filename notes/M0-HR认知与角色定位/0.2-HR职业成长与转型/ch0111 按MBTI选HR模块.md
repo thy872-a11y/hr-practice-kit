@@ -6,6 +6,7 @@ title: "按MBTI选HR模块"
 date: 2024-04-27
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "职业规划与模块选择"
 chars: 1177
 url: https://www.douyin.com/video/7362328733220375862
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "职业规划与模块选择"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Lv0xwBaXoie66ik1Vyec7ffhnGd"
 ---
 

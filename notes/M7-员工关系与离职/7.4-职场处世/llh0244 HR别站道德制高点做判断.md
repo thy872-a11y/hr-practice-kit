@@ -6,6 +6,7 @@ title: "HR别站道德制高点做判断"
 date: 2025-04-30
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "向上管理与跨部门"
 chars: 421
 url: https://www.douyin.com/video/7498783109555490067
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "向上管理与跨部门"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/KpKbwWbIjipqojky9VdcBjpMndh"
 ---
 

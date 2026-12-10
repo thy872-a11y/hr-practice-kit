@@ -6,6 +6,7 @@ title: "国企HRD复试实操答疑"
 date: 2025-05-24
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "组织与部门岗位设置"
 chars: 223
 url: https://www.douyin.com/video/7507818549101006099
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/F3Gpws6YJiCq13kYLrbc0rzanOd"
 ---
 

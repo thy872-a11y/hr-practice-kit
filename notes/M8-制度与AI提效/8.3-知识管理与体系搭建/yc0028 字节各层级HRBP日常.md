@@ -6,6 +6,7 @@ title: "字节各层级HRBP日常"
 date: 2026-08-22
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "制度与流程搭建"
 chars: 609
 url: https://www.douyin.com/video/7676526769465298228
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "制度与流程搭建"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/YrVawa7BEiSdCPkxdMocCazrnsc"
 ---
 

@@ -6,6 +6,7 @@ title: "KSF薪酬全绩效怎么算"
 date: 2026-06-16
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 3838
 url: https://www.bilibili.com/video/BV1Tgju6LEPh?p=76
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/D1qOwadOSiiaqekMjTzcbmjjnAd"
 ---
 

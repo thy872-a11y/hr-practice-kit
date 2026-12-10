@@ -6,6 +6,7 @@ title: "HR处理劳动关系的段位"
 date: 2025-06-19
 type: 图文笔记
 module: M7
+pillar: [HRBP, COE]
 node: "沟通逻辑与模板"
 chars: 459
 url: https://www.douyin.com/video/7517583113979989283
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/HiEswrunQibxBok2KY5cMktmnKh"
 ---
 

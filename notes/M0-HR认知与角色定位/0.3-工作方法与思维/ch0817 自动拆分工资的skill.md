@@ -6,6 +6,7 @@ title: "自动拆分工资的skill"
 date: 2026-09-04
 type: 口播视频
 module: M0
+pillar: [HRBP]
 node: "HR 择业与行业观察"
 chars: 481
 url: https://www.douyin.com/video/7681608946872467643
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 择业与行业观察"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/ESDww9ogpiIo28kTMMxcGxDNncc"
 ---
 

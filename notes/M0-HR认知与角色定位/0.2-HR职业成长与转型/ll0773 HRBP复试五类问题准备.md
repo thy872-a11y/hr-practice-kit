@@ -6,6 +6,7 @@ title: "HRBP复试五类问题准备"
 date: 2024-10-17
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "职业规划与模块选择"
 chars: 474
 url: https://www.douyin.com/video/7426589134229081407
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "职业规划与模块选择"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RF74wzkTsioobmkSr83cEHapn6A"
 ---
 

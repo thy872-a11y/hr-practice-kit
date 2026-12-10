@@ -6,6 +6,7 @@ title: "KSF绩效模式的四个要素"
 date: 2026-02-23
 type: 图文笔记
 module: M4
+pillar: [COE, HRBP]
 node: "薪酬体系搭建总思路"
 chars: 742
 url: https://www.douyin.com/video/7609995482567380258
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M4
   - "薪酬体系搭建总思路"
+  - 模块/薪酬与激励
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/QvipwMybYiuKjfkPJYXczWPan2g"
 ---
 

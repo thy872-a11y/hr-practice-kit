@@ -6,6 +6,7 @@ title: "HRD面试成功案例"
 date: 2026-05-10
 type: 图文笔记
 module: M4
+pillar: [COE]
 node: "薪酬调研与数学规律"
 chars: 231
 url: https://www.douyin.com/video/7638085076911213830
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M4
   - "薪酬调研与数学规律"
+  - 模块/薪酬与激励
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/SB8CwJle1iC0l2k9P0bcXUSFnvg"
 ---
 

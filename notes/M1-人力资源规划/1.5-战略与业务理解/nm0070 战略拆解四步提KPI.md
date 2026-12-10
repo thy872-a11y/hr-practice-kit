@@ -6,6 +6,7 @@ title: "战略拆解四步提KPI"
 date: 2026-08-17
 type: 口播转写
 module: M1
+pillar: [HRBP, COE]
 node: "组织与部门岗位设置"
 chars: 1102
 url: https://www.douyin.com/video/7674977801548657640
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M1
   - "组织与部门岗位设置"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/TAovw8dT0ie0kpkPSNecWCN2nbg"
 ---
 

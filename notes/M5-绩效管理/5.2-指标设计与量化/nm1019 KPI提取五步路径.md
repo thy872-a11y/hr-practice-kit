@@ -6,6 +6,7 @@ title: "KPI提取五步路径"
 date: 2022-12-18
 type: 口播转写
 module: M5
+pillar: [COE, HRBP]
 node: "绩效落地前提与误区"
 chars: 1200
 url: https://www.douyin.com/video/7178492128522177792
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/OtYbwrFRTiaj83kI61PcjcswnUM"
 ---
 

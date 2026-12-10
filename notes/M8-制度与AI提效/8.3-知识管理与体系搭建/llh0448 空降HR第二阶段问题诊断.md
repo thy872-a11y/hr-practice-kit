@@ -6,6 +6,7 @@ title: "空降HR第二阶段问题诊断"
 date: 2024-05-05
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 637
 url: https://www.douyin.com/video/7363569715739938098
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Mb45wD0WXifw6AkTk2Hc4CUVnte"
 ---
 

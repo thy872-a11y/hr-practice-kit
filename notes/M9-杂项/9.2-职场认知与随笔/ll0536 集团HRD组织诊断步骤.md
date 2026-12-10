@@ -6,6 +6,7 @@ title: "集团HRD组织诊断步骤"
 date: 2025-06-19
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 503
 url: https://www.douyin.com/video/7517589746697145627
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/NbwAwx5NAidM0Dkj2D8ciNe6nGQ"
 ---
 

@@ -6,6 +6,7 @@ title: "HR成长的认知突围"
 date: 2026-05-14
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "同事关系与情绪"
 chars: 545
 url: https://www.douyin.com/video/7639674800893398281
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "同事关系与情绪"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/OLTpwtySUicm3IkACYpcYurznXd"
 ---
 

@@ -6,6 +6,7 @@ title: "HRD必读的八本书"
 date: 2024-09-11
 type: 口播视频
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 1033
 url: https://www.douyin.com/video/7413194179360181504
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/WjbPwhkddiv6WSkBR0Gc9HNlnSd"
 ---
 

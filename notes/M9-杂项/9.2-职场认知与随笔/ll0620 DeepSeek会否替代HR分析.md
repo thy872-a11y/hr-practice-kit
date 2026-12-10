@@ -6,6 +6,7 @@ title: "DeepSeek会否替代HR分析"
 date: 2025-04-02
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 1155
 url: https://www.douyin.com/video/7488555947984538932
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/TgxYwn2wCiCH6Fk5EHIc48rznQh"
 ---
 

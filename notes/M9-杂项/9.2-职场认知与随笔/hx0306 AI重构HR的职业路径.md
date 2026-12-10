@@ -6,6 +6,7 @@ title: "AI重构HR的职业路径"
 date: 2026-10-28
 type: 口播转写
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 3759
 url: https://www.bilibili.com/video/BV1pyxL6UEUJ?p=5
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/EAEywmIEXiKS5nksUwAc0uNrnLb"
 ---
 

@@ -6,6 +6,7 @@ title: "HR私人AI助理的选型与部署"
 date: 2026-06-14
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "常用表格与设计思路"
 chars: 2196
 url: https://www.douyin.com/video/7650922155086006257
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/YieOwtx2siDdaakTbzfcA9WRnUf"
 ---
 

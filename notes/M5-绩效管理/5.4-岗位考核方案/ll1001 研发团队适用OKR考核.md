@@ -6,6 +6,7 @@ title: "研发团队适用OKR考核"
 date: 2023-07-18
 type: 图文笔记
 module: M5
+pillar: [COE, HRBP]
 node: "指标设计与目标管理"
 chars: 686
 url: https://www.douyin.com/video/7257088092081818899
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/RbLfwHKR0iFVxvk1avJcbzv1nKh"
 ---
 

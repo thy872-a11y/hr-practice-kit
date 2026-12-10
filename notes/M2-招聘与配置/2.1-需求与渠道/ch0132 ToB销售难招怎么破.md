@@ -6,6 +6,7 @@ title: "ToB销售难招怎么破"
 date: 2024-05-07
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "人才画像刻画"
 chars: 1954
 url: https://www.douyin.com/video/7366046117613554983
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "人才画像刻画"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/NPdawyq4lit194kICDucrtUbnph"
 ---
 

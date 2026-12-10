@@ -6,6 +6,7 @@ title: "招聘如何转型做HRBP"
 date: 2026-04-26
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 420
 url: https://www.douyin.com/video/7633052852126059819
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/ThccwWhiFiw9o2k9bufcYb96nwc"
 ---
 

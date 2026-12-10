@@ -6,6 +6,7 @@ title: "字节HRBP带教逻辑"
 date: 2026-09-16
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 222
 url: https://www.douyin.com/video/7685798753382534400
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/Fn7qwZnv9iTlIiktBgBcWAXWngg"
 ---
 

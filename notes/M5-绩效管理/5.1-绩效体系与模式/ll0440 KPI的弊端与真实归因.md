@@ -6,6 +6,7 @@ title: "KPI的弊端与真实归因"
 date: 2025-09-26
 type: 图文笔记
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 1161
 url: https://www.douyin.com/video/7554201055131716902
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/PrH4wSMFmi6S9mkKZcucYGx0nhb"
 ---
 

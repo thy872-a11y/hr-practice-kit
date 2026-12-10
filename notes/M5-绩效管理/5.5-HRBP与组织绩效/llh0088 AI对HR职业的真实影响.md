@@ -6,6 +6,7 @@ title: "AI对HR职业的真实影响"
 date: 2026-04-01
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "绩效落地前提与误区"
 chars: 746
 url: https://www.douyin.com/video/7623717221910465819
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/D4bMwXFPaiYWqgkobNScFgiUnX6"
 ---
 

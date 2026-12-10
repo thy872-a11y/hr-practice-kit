@@ -6,6 +6,7 @@ title: "招聘降本增效STAR面试案例"
 date: 2026-07-09
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: "综合"
 chars: 463
 url: https://www.douyin.com/video/7660481370468466410
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "综合"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/F4HwwcFXeidxxFklg5jcqaNMnQf"
 ---
 

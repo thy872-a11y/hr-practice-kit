@@ -6,6 +6,7 @@ title: "我用DeepSeek的六个场景"
 date: 2025-02-26
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 1622
 url: https://www.douyin.com/video/7475326391140076860
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "未归类"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/SPRnwhduXi5ATLk1i17cmc7bnDb"
 ---
 

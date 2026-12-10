@@ -6,6 +6,7 @@ title: "OKR与KPI的适用条件"
 date: 2024-07-24
 type: 图文笔记
 module: M2
+pillar: [SSC, HRBP]
 node: "人力规划先行"
 chars: 556
 url: https://www.douyin.com/video/7395143908465937664
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/SSC
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/UwxbwXAmriPNyCkqksMcApypnJO"
 ---
 

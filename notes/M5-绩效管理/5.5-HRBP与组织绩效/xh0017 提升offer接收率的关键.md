@@ -6,6 +6,7 @@ title: "提升offer接收率的关键"
 date: 2026-10-20
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "绩效面谈与结果应用"
 chars: 135
 url: https://www.douyin.com/video/7698559023045446921
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效面谈与结果应用"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/KIbqwo99SieRIIknDcscwy8XnBg"
 ---
 

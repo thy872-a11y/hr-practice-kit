@@ -6,6 +6,7 @@ title: "HRBP四项核心能力"
 date: 2023-01-02
 type: 口播转写
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 1451
 url: https://www.douyin.com/video/7184057247771708706
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/U3c4w5yYui19dgkOxiRcyxGVnfo"
 ---
 

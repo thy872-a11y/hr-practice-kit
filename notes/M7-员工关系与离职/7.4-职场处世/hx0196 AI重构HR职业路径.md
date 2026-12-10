@@ -6,6 +6,7 @@ title: "AI重构HR职业路径"
 date: 2026-10-22
 type: 口播转写
 module: M7
+pillar: [HRBP]
 node: "员工责任心与机制"
 chars: 9170
 url: https://www.bilibili.com/video/BV1ivnm6jEx3?p=36
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "员工责任心与机制"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/PoUywU5E2iigzhkyD38cYfqYnyg"
 ---
 

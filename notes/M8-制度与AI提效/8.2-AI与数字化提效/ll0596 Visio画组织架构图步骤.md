@@ -6,6 +6,7 @@ title: "Visio画组织架构图步骤"
 date: 2025-04-22
 type: 口播转写
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 549
 url: https://www.douyin.com/video/7495952825222991138
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/WKR8wf3q7iqRO2kwdRQc7HnOnue"
 ---
 

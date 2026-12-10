@@ -6,6 +6,7 @@ title: "空降HR第三阶段做出亮点"
 date: 2024-05-06
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "HR 知识库与网络存储"
 chars: 638
 url: https://www.douyin.com/video/7365351507627101479
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/S6Rdw1EcPioh3ik6shacdAySnid"
 ---
 

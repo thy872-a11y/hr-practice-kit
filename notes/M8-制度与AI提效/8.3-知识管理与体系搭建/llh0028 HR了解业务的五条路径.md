@@ -6,6 +6,7 @@ title: "HR了解业务的五条路径"
 date: 2026-09-10
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "常用表格与设计思路"
 chars: 1026
 url: https://www.douyin.com/video/7683872691870371108
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Ph44ww4gdi18hYkOaYUcVxoyngb"
 ---
 

@@ -6,6 +6,7 @@ title: "初创HR与大厂HR的关注点差异"
 date: 2026-03-13
 type: 口播视频
 module: M2
+pillar: [HRBP, SSC]
 node: "人力规划先行"
 chars: 841
 url: https://www.douyin.com/video/7616592601123665658
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/OISXwL7rsiKKQFkvS0acMzJTn3e"
 ---
 

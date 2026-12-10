@@ -6,6 +6,7 @@ title: "分位值函数与Excel选择"
 date: 2026-07-23
 type: 口播转写
 module: M3
+pillar: [SSC, COE]
 node: "社保公积金与基数"
 chars: 937
 url: https://www.douyin.com/video/7665510361151311154
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M3
   - "社保公积金与基数"
+  - 模块/入职与用工合规
+  - 三支柱/SSC
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/JwtgwurX3iakbUkNCGWcrKjlnPh"
 ---
 

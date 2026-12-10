@@ -6,6 +6,7 @@ title: "HRBP面试团队赋能题"
 date: 2025-06-22
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "心法与常见坑"
 chars: 125
 url: https://www.douyin.com/video/7518608712186006822
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "心法与常见坑"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/XjoswOeuEibH5akmeWucp52gnMV"
 ---
 

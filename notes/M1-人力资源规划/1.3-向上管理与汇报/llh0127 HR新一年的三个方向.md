@@ -6,6 +6,7 @@ title: "HR新一年的三个方向"
 date: 2026-01-04
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "战略理解与价值链"
 chars: 297
 url: https://www.douyin.com/video/7591437915331333411
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/BhGnwzySAiwrZ8kFis8clqG1nJc"
 ---
 

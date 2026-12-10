@@ -6,6 +6,7 @@ title: "HRBP的三项基本功"
 date: 2025-03-24
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 585
 url: https://www.douyin.com/video/7485363538010098981
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/NM5CwIFnriHUtSkVf9DcISpAn0g"
 ---
 

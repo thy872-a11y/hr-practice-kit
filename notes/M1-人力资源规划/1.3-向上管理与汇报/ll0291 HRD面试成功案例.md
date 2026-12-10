@@ -6,6 +6,7 @@ title: "HRD面试成功案例"
 date: 2026-03-15
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "年度人力资源计划与预算"
 chars: 362
 url: https://www.douyin.com/video/7617288341075102982
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "年度人力资源计划与预算"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/XJVwwJZXSiMk8kkRIqLc6Y5InJg"
 ---
 

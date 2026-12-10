@@ -6,6 +6,7 @@ title: "AI抢不走的三块HR能力"
 date: 2026-06-22
 type: 图文笔记
 module: M2
+pillar: [HRBP]
 node: "简历与应聘登记表"
 chars: 266
 url: https://www.douyin.com/video/7653817723490891433
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M2
   - "简历与应聘登记表"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/CP9cwcebXi2OlMkAQEScIgIsnge"
 ---
 

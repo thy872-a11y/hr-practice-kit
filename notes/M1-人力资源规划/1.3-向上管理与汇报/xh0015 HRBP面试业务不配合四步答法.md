@@ -6,6 +6,7 @@ title: "HRBP面试业务不配合四步答法"
 date: 2026-10-28
 type: 口播转写
 module: M1
+pillar: [HRBP]
 node: "企业文化与团建"
 chars: 964
 url: https://www.douyin.com/video/7701629717849328896
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "企业文化与团建"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/AgKjwrXfDiHSwMkznFic7xHbnoh"
 ---
 

@@ -6,6 +6,7 @@ title: "餐饮连锁HR的业务融入"
 date: 2026-04-26
 type: 图文笔记
 module: M9
+pillar: [HRBP]
 node: "综合"
 chars: 118
 url: https://www.douyin.com/video/7632159145155661108
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - "综合"
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/TnETwvVguiGFjdkxzRPcz5obn7b"
 ---
 

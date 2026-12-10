@@ -6,6 +6,7 @@ title: "OKR评价与激励四步"
 date: 2026-06-02
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 125
 url: https://www.douyin.com/video/7646782175769087282
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/Qx5bwyf0oiWWCmk5ZZMcCWNznMh"
 ---
 

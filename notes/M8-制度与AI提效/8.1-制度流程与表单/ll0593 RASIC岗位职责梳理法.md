@@ -6,6 +6,7 @@ title: "RASIC岗位职责梳理法"
 date: 2025-04-24
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "HR 知识库与网络存储"
 chars: 402
 url: https://www.douyin.com/video/7496691962385272116
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/DfEiwCqmii53vZkUYPCcOVpmnTb"
 ---
 

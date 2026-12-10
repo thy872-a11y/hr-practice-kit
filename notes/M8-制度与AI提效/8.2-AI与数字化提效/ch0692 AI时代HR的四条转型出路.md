@@ -6,6 +6,7 @@ title: "AI时代HR的四条转型出路"
 date: 2026-04-12
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "HR 知识库与网络存储"
 chars: 1951
 url: https://www.douyin.com/video/7627533325624157809
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/EBYBwQhELiEbxwkAH8dcVRUenVb"
 ---
 

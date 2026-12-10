@@ -6,6 +6,7 @@ title: "HRBP如何给团队赋能"
 date: 2024-03-20
 type: 图文笔记
 module: M0
+pillar: [HRBP]
 node: "HR 角色定位与老板关系"
 chars: 901
 url: https://www.douyin.com/video/7348043958318157106
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/K83GwpTdCiT22ZkP57Rc4UNynuh"
 ---
 

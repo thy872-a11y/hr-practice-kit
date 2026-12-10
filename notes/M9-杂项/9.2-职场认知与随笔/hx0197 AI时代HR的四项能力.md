@@ -6,6 +6,7 @@ title: "AI时代HR的四项能力"
 date: 2026-10-22
 type: 口播转写
 module: M9
+pillar: [HRBP]
 node: ""
 chars: 4303
 url: https://www.bilibili.com/video/BV1ivnm6jEx3?p=37
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M9
   - ""
+  - 模块/行业案例与杂项
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/LYTxwkULOiuwPqkhQzmch3y7nsd"
 ---
 

@@ -6,6 +6,7 @@ title: "HRBP四角色模型"
 date: 2026-10-25
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 299
 url: https://www.douyin.com/video/7700268784719793417
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/V7KOwgNdvivdn8k96kzclXOwnPc"
 ---
 

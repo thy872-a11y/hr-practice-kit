@@ -6,6 +6,7 @@ title: "HRBP三项核心修炼"
 date: 2025-01-14
 type: 口播转写
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 1627
 url: https://www.douyin.com/video/7459746903563980047
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/TePFw038Wi9zk9kcmS7cm9fDnod"
 ---
 

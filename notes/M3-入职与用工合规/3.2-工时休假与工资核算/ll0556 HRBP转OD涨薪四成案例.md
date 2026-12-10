@@ -6,6 +6,7 @@ title: "HRBP转OD涨薪四成案例"
 date: 2025-05-30
 type: 图文笔记
 module: M3
+pillar: [SSC, COE]
 node: "工资计算实务"
 chars: 784
 url: https://www.douyin.com/video/7510059847883197737
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M3
   - "工资计算实务"
+  - 模块/入职与用工合规
+  - 三支柱/SSC
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/FkQNwQFksiaOl1kaQR5cVYfFnid"
 ---
 

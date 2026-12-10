@@ -6,6 +6,7 @@ title: "HRBP组织诊断怎么做"
 date: 2026-06-15
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "HR 知识库与网络存储"
 chars: 301
 url: https://www.douyin.com/video/7651458733528108294
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/CQWKwOGnKiQy17kCyOzcHLZbnVe"
 ---
 

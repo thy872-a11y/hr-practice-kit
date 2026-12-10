@@ -6,6 +6,7 @@ title: "HRBP的职责与达成要点"
 date: 2025-09-03
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "人才画像刻画"
 chars: 1780
 url: https://www.douyin.com/video/7545456815284374842
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "人才画像刻画"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/GUyzwtVK4ipqiYkUTCecQdCBnWh"
 ---
 

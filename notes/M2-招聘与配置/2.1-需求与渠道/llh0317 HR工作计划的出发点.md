@@ -6,6 +6,7 @@ title: "HR工作计划的出发点"
 date: 2024-12-23
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "人力规划先行"
 chars: 449
 url: https://www.douyin.com/video/7451526397387885839
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "人力规划先行"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/T9YIw4R0Ji0KPskxqvFcV2iEnbg"
 ---
 

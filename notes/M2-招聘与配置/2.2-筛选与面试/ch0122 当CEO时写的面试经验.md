@@ -6,6 +6,7 @@ title: "当CEO时写的面试经验"
 date: 2024-05-02
 type: 图文笔记
 module: M2
+pillar: [HRBP, SSC]
 node: "面试方法论"
 chars: 2347
 url: https://www.douyin.com/video/7364350729542257939
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M2
   - "面试方法论"
+  - 模块/招聘与配置
+  - 三支柱/HRBP
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/IhFLwtdx2i6Otqk5ThOcSjt4nmf"
 ---
 

@@ -6,6 +6,7 @@ title: "HR年度规划的撰写框架"
 date: 2026-02-26
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "常用表格与设计思路"
 chars: 314
 url: https://www.douyin.com/video/7611106402886487359
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/EejQwFtdVikIB4kyyGTcaakNn9c"
 ---
 

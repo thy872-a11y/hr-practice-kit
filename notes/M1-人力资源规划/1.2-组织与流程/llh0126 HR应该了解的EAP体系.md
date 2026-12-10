@@ -6,6 +6,7 @@ title: "HR应该了解的EAP体系"
 date: 2026-01-06
 type: 图文笔记
 module: M1
+pillar: [COE]
 node: "战略理解与价值链"
 chars: 1324
 url: https://www.douyin.com/video/7592173172695321896
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "战略理解与价值链"
+  - 模块/人力资源规划
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/JSciw96nZiTYaYkly1Lc2kuRncg"
 ---
 

@@ -6,6 +6,7 @@ title: "面试HRBP高死亡率问题答法"
 date: 2025-04-13
 type: 图文笔记
 module: M1
+pillar: [HRBP]
 node: "岗位职责梳理"
 chars: 1184
 url: https://www.douyin.com/video/7492601494290582819
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M1
   - "岗位职责梳理"
+  - 模块/人力资源规划
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/XVc9w06qqiclmEkeUF0cFY4Onpb"
 ---
 

@@ -6,6 +6,7 @@ title: "HR跳槽面试的七个必答题"
 date: 2025-05-12
 type: 图文笔记
 module: M7
+pillar: [HRBP]
 node: "沟通逻辑与模板"
 chars: 673
 url: https://www.douyin.com/video/7503489718630354211
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M7
   - "沟通逻辑与模板"
+  - 模块/员工关系与离职
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/NWuswTHJKiHqUpkFK91czk7nnvf"
 ---
 

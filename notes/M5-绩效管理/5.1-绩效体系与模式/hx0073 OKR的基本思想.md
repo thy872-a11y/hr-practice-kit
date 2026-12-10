@@ -6,6 +6,7 @@ title: "OKR的基本思想"
 date: 2026-06-16
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "指标设计与目标管理"
 chars: 5487
 url: https://www.bilibili.com/video/BV1Tgju6LEPh?p=73
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/WFFewi1Vqilubrk8Smkc4VzKnSb"
 ---
 

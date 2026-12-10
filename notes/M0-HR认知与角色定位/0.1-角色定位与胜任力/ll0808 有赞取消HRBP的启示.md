@@ -6,6 +6,7 @@ title: "有赞取消HRBP的启示"
 date: 2024-08-19
 type: 图文笔记
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 1185
 url: https://www.douyin.com/video/7404724020328893722
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/CC80wVhfkiSydrk7I66cETntn6c"
 ---
 

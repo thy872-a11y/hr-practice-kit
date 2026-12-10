@@ -6,6 +6,7 @@ title: "HR为什么必须懂业务"
 date: 2025-12-03
 type: 图文笔记
 module: M4
+pillar: [COE]
 node: "销售提成与阶梯测算"
 chars: 319
 url: https://www.douyin.com/video/7579574339838790963
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M4
   - "销售提成与阶梯测算"
+  - 模块/薪酬与激励
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/AZTcwUMzkiQ2rDkk25AcK909nfy"
 ---
 

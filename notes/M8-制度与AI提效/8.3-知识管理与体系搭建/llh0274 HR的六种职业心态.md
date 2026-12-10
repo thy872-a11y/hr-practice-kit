@@ -6,6 +6,7 @@ title: "HR的六种职业心态"
 date: 2025-03-01
 type: 图文笔记
 module: M8
+pillar: [COE]
 node: "AI 工具提效"
 chars: 413
 url: https://www.douyin.com/video/7476516526837828883
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/NV5GwpWdDiFgngk55aEcIHDunZf"
 ---
 

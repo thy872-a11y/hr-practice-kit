@@ -6,6 +6,7 @@ title: "KPI加工作计划考核法"
 date: 2022-01-05
 type: 口播转写
 module: M5
+pillar: [COE]
 node: "指标设计与目标管理"
 chars: 2465
 url: https://www.douyin.com/video/7049705950118251776
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "指标设计与目标管理"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/EwmhwpmNMiUx48kIdXLctJXWnZc"
 ---
 

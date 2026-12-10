@@ -6,6 +6,7 @@ title: "HRBP夹在中间怎么办"
 date: 2026-02-02
 type: 图文笔记
 module: M5
+pillar: [HRBP]
 node: "职能部门考核"
 chars: 220
 url: https://www.douyin.com/video/7602105755872922931
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "职能部门考核"
+  - 模块/绩效管理
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/AC3cwPvL6ic6uBkni7JcRwsInTd"
 ---
 

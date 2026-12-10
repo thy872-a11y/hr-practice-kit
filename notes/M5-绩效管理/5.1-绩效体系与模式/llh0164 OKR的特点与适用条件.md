@@ -6,6 +6,7 @@ title: "OKR的特点与适用条件"
 date: 2025-10-18
 type: 图文笔记
 module: M5
+pillar: [COE]
 node: "绩效落地前提与误区"
 chars: 983
 url: https://www.douyin.com/video/7562493874116087059
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M5
   - "绩效落地前提与误区"
+  - 模块/绩效管理
+  - 三支柱/COE
 feishu: "https://my.feishu.cn/wiki/QIn3wSGtHiyyglkUILgcO7mFn7d"
 ---
 

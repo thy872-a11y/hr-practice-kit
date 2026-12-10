@@ -6,6 +6,7 @@ title: "百万年薪HRD跳槽复盘"
 date: 2026-05-26
 type: 口播转写
 module: M0
+pillar: [HRBP]
 node: "心法与常见坑"
 chars: 2474
 url: https://www.douyin.com/video/7644005068324359424
@@ -13,6 +14,8 @@ tags:
   - HR实操百科
   - M0
   - "心法与常见坑"
+  - 模块/HR认知与角色定位
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/QgqUwEFSriM5VpkHOjJcYM7mnfb"
 ---
 

@@ -6,6 +6,7 @@ title: "HR与HRBP的本质区别"
 date: 2022-09-06
 type: 口播转写
 module: M0
+pillar: [COE, HRBP]
 node: "HR 角色定位与老板关系"
 chars: 749
 url: https://www.douyin.com/video/7140250795793993000
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M0
   - "HR 角色定位与老板关系"
+  - 模块/HR认知与角色定位
+  - 三支柱/COE
+  - 三支柱/HRBP
 feishu: "https://my.feishu.cn/wiki/H8whwwqqdicBbakfcxhck4jInBd"
 ---
 

@@ -6,6 +6,7 @@ title: "AI时代哪些HR工作会被取代"
 date: 2024-03-09
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "常用表格与设计思路"
 chars: 1702
 url: https://www.douyin.com/video/7344272061394685210
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "常用表格与设计思路"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/Bp4GwEAQ9iuIkYkT0ZPcDFeBnYb"
 ---
 

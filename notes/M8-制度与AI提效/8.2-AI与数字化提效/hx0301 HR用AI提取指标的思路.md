@@ -6,6 +6,7 @@ title: "HR用AI提取指标的思路"
 date: 2026-01-19
 type: 口播转写
 module: M8
+pillar: [COE, SSC]
 node: "HR 知识库与网络存储"
 chars: 6400
 url: https://www.bilibili.com/video/BV1Z9keBaE3c
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "HR 知识库与网络存储"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/TTNZwDkuaiuoVPkPixCcxq2cnVh"
 ---
 

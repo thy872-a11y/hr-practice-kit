@@ -6,6 +6,7 @@ title: "HR用AI提效的八个场景"
 date: 2026-07-13
 type: 图文笔记
 module: M8
+pillar: [COE, SSC]
 node: "AI 工具提效"
 chars: 977
 url: https://www.douyin.com/video/7661663324497790641
@@ -13,6 +14,9 @@ tags:
   - HR实操百科
   - M8
   - "AI 工具提效"
+  - 模块/制度与AI提效
+  - 三支柱/COE
+  - 三支柱/SSC
 feishu: "https://my.feishu.cn/wiki/NDs6ws11eieyPAkqNLZc7IL4nPh"
 ---
 
