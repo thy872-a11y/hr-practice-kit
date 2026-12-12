@@ -13,6 +13,11 @@ desktop.ini
 ~
 _wc_t*.md
 
+# 本地向量库与脚本缓存（绝不入库）
+.chroma/
+__pycache__/
+*.pyc
+
 # 个人/敏感数据（绝不入库）
 *.xlsx
 !templates/**/*.xlsx

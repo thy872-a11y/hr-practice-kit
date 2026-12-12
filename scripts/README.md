@@ -1,0 +1,61 @@
+# scripts/ · 把同一份数据接到三种检索方式
+
+本目录不改正文、不改目录结构。所有脚本都只读 `data/hr-notes.csv` 与 `notes/`，产出物（向量库、报告）默认落在仓库外或 `.gitignore` 目录里。
+
+## 同一份数据，三种用法
+
+| 用法 | 解决什么 | 在哪 | 依赖 |
+|---|---|---|---|
+| **结构化查询** | 按模块 / 子类 / 三支柱精确筛 | 飞书多维表格（3366 行 × 7 列，COE / HRBP / SSC 三个视图）；Obsidian Dataview | 飞书账号；Dataview 插件 |
+| **全文/关键词** | 找一句话出现在哪篇 | GitHub `index/`、本地 `grep` | 无 |
+| **语义检索 / AI 问答** | 「试用期辞退该走什么流程」这类模糊问题 | 本目录的向量库脚本 | Python + Chroma + Embedding API |
+
+前面两种已经建好，打开就能用：
+
+- 飞书多维表格：<https://my.feishu.cn/base/L28IbM0Z2ajssUsO1uWcUk5Vnvh>，视图已按 `三支柱角色 intersects COE / HRBP / SSC` 建好，点视图名即切换，不复制数据。
+- Obsidian：`99 体系文档/05 Dataview 角色视图.md`，装 Dataview 插件后三张表自动生成。
+
+## 向量库 / RAG 怎么跑
+
+流程只有四步：**读 CSV → 读笔记正文 → 切块 → Embedding 后写入 Chroma**。问答时反过来：问题向量化 → 检索 top-k → 拼进 prompt → LLM 作答，答案附原文出处。
+
+```bash
+# 0. 先装依赖（只在本地装，不需要写进仓库）
+pip install chromadb openai
+
+# 1. 空跑：不调 API、不写库，先看切块结果对不对
+python scripts/build_vector_index.py --dry-run
+
+# 2. 建索引：把 3366 篇切成块写入本地 Chroma
+export EMBEDDING_API_KEY='你的 key'
+export EMBEDDING_BASE_URL='https://ark.cn-beijing.volces.com/api/v3'
+export EMBEDDING_MODEL='你的 embedding 模型 ID'
+python scripts/build_vector_index.py
+
+# 3. 问一句
+export LLM_API_KEY='你的 key'
+export LLM_BASE_URL='https://ark.cn-beijing.volces.com/api/v3'
+export LLM_MODEL='你的聊天模型 ID'
+python scripts/ask_hr.py --question "业务部门要辞退一个试用期员工，我该走什么流程？"
+```
+
+默认配置兼容火山方舟的 OpenAI 兼容接口；换任何兼容接口只改三个环境变量即可。
+
+**没有 API key 也能验证切块**：`--dry-run` 只用标准库，输出篇数、块数、平均块长与三块预览。要完全离线跑，可 `pip install sentence-transformers` 后加 `--local`，Embedding 在本机算，不联网。
+
+## 隐私边界
+
+- 脚本默认只把向量写进**本机** `.chroma/`（已在 `.gitignore`），不回传笔记正文到任何公开仓库。
+- 只有 Embedding / LLM 那两步会把文本发给**你自己配置的** API；用公共 API 前请确认服务商的数据条款。
+- `scripts/audit_privacy.py` 可复跑隐私体检，报告写到工作区根目录，不进公开仓库。上库前建议先跑一次。
+
+## 文件清单
+
+| 文件 | 作用 |
+|---|---|
+| `export_pillar_rules.py` | 从 `pillar_layer.py` 导出 39 子类映射规则到 `docs/06-子类映射规则.md` |
+| `gen_pillar_chart.py` | 从 CSV 统计三支柱分布，生成 `assets/pillar-distribution.svg` |
+| `build_feishu_views.py` | 幂等创建飞书 COE / HRBP / SSC 筛选视图 |
+| `audit_privacy.py` | 只读扫描手机号、身份证、邮箱、姓名标签等敏感项 |
+| `build_vector_index.py` | CSV → 正文 → 切块 → Embedding → Chroma |
+| `ask_hr.py` | 检索 + 生成，输出答案与引用来源 |
