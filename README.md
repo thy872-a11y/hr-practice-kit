@@ -47,8 +47,9 @@
 **没有一篇笔记被搬动过。** 同一份资料在磁盘上只有一个位置，在检索上有两个入口：`tag:#模块/薪酬与激励` 回答「它讲什么」，`tag:#三支柱/HRBP` 回答「谁来用」。一篇笔记如果既涉及定政策又涉及落地，会同时挂两个角色，不强行二选一。
 
 - 视图页：[index/三支柱视图.md](index/三支柱视图.md)——矩阵、按角色列模块、每块篇数
+- **在线筛选**：[飞书多维表格](https://my.feishu.cn/base/L28IbM0Z2ajssUsO1uWcUk5Vnvh)——3366 行，模块 / 子类 / 三支柱角色三列都能筛，字段类型就是单选与多选；同一份数据的飞书页面版在 [04 三支柱视图](https://my.feishu.cn/wiki/WCCWwhViJinYikk2gYjcwSIHnhf)
 - 按角色选模板：[docs/05-按角色选模板.md](docs/05-按角色选模板.md)——60 份模板按 COE / HRBP / SSC 分三张表（COE 42 份、HRBP 36 份、SSC 19 份，可重叠）
-- 全量清单：[data/hr-notes.csv](data/hr-notes.csv)——3366 行 × 6 列，可直接导进飞书多维表格或 Excel 做透视
+- 全量清单：[data/hr-notes.csv](data/hr-notes.csv)——3366 行 × 7 列，与飞书多维表格同一份数据，也可用 Excel 做透视
 - 字段口径：`module`（所属模块，单选）/ `pillar`（三支柱角色，可多值）
 
 ## 全站导航
