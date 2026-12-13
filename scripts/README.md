@@ -8,7 +8,7 @@
 |---|---|---|---|
 | **结构化查询** | 按模块 / 子类 / 三支柱精确筛 | 飞书多维表格（3366 行 × 7 列，COE / HRBP / SSC 三个视图）；Obsidian Dataview | 飞书账号；Dataview 插件 |
 | **全文/关键词** | 找一句话出现在哪篇 | GitHub `index/`、本地 `grep` | 无 |
-| **语义检索 / AI 问答** | 「试用期辞退该走什么流程」这类模糊问题 | 本目录的向量库脚本 | Python + Chroma + Embedding API |
+| **语义检索 / AI 问答** | 「试用期辞退该走什么流程」这类模糊问题 | 本目录的向量库脚本（模型在本机） | Python + numpy + onnxruntime |
 
 前面两种已经建好，打开就能用：
 
@@ -44,9 +44,9 @@ python scripts/bot_server.py          # 或双击 start_bot.bat
 
 机器人在本机跑，**关掉窗口或关机就下线**，这是本方案的边界。要 7×24 在线，把 `bot_server.py` 挂到一台常开的机器上即可，代码不用改。
 
-## 向量库 / RAG 怎么跑
+## 备选路线：接外部 Embedding / LLM（作者未启用）
 
-流程只有四步：**读 CSV → 读笔记正文 → 切块 → Embedding 后写入 Chroma**。问答时反过来：问题向量化 → 检索 top-k → 拼进 prompt → LLM 作答，答案附原文出处。
+下面是另一条路：调外部 Embedding API 建 Chroma 库，再用大模型把几段揉成一段话。**当前没有用这条**——本机离线版已经够用，且不产生费用、不向外部发送正文。等真需要「生成式综述」时再走，脚本留着没删。
 
 ```bash
 # 0. 先装依赖（只在本地装，不需要写进仓库）
@@ -86,5 +86,8 @@ python scripts/ask_hr.py --question "业务部门要辞退一个试用期员工�
 | `gen_pillar_chart.py` | 从 CSV 统计三支柱分布，生成 `assets/pillar-distribution.svg` |
 | `build_feishu_views.py` | 幂等创建飞书 COE / HRBP / SSC 筛选视图 |
 | `audit_privacy.py` | 只读扫描手机号、身份证、邮箱、姓名标签等敏感项 |
-| `build_vector_index.py` | CSV → 正文 → 切块 → Embedding → Chroma |
-| `ask_hr.py` | 检索 + 生成，输出答案与引用来源 |
+| `build_local_index.py` | CSV → 正文 → 切块 3418 块 → 本机 ONNX 向量（已跑通） |
+| `local_qa.py` | 检索：一句话问题 → 最相关原文 + 出处（已跑通） |
+| `bot_server.py` | 飞书应答服务：收消息 → 检索 → 回消息（已跑通） |
+| `build_vector_index.py` | 备选：CSV → 切块 → 外部 Embedding → Chroma（未启用） |
+| `ask_hr.py` | 备选：检索 + 大模型生成答案（未启用） |
