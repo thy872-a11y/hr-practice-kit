@@ -10,7 +10,7 @@
 - 按 message_id 去重，重启不会重复回答旧消息
 - 检索失败也回一句话，不让人干等
 """
-import os, re, sys, json, time, shutil, argparse, subprocess, threading
+import os, re, sys, json, time, shutil, argparse, subprocess, threading, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KIT = os.path.dirname(HERE)
@@ -34,12 +34,16 @@ HELP = """我可以从这套 HR 实操库里找答案，共 3366 篇笔记。
   /help   看这段说明
 """
 
+# 这些是「消息没显示」类的反馈，不是问题，不能当检索输入
+CASUAL_RE = re.compile(
+    r"^(没有看到|没看到|看不到|没收到|收不到|打不开|空的|没有内容|没有东西|"
+    r"啥也没有|显示不全|断了|乱码|在吗|你好|hi|hello|收到|ok|好了)[!！。.？?~～\s]*$",
+    re.I)
+
 
 def find_cli():
-    """定位 lark-cli 的运行方式：直接命令，或 node + run.js。"""
-    exe = shutil.which("lark-cli") or shutil.which("lark")
-    if exe:
-        return [exe]
+    # 优先用 node + run.js：lark-cli.CMD 是批处理壳，参数里的换行会被 cmd 截断，
+    # 多段 markdown 用壳发出去只剩第一行（实测踩过）。
     node = os.path.expandvars(r"%USERPROFILE%\.workbuddy\binaries\node\versions")
     runjs = os.path.expandvars(
         r"%USERPROFILE%\.workbuddy\binaries\node\cli-connector-packages"
@@ -49,6 +53,9 @@ def find_cli():
             p = os.path.join(node, v, "node.exe")
             if os.path.exists(p):
                 return [p, runjs]
+    exe = shutil.which("lark-cli") or shutil.which("lark")
+    if exe:
+        return [exe]
     raise SystemExit("找不到 lark-cli。请把 lark-cli 加到 PATH，或设置 LARK_CLI。")
 
 
@@ -93,13 +100,24 @@ def save_state(st):
 
 
 def send(chat_id, text, as_markdown=False):
-    args = ["im", "+messages-send", "--chat-id", chat_id, "--as", "bot"]
-    args += ["--markdown", text] if as_markdown else ["--text", text]
-    r = cli(*args)
-    ok = '"ok": true' in (r.stdout or "")
-    if not ok:
-        log("发送失败", chat_id, (r.stdout or r.stderr)[:200])
-    return ok
+    """发消息。正文写进临时文件再用 @file 传，避免命令行参数把换行截掉。"""
+    fd, path = tempfile.mkstemp(prefix="hrq_", suffix=".md", dir=CACHE)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        flag = "--markdown" if as_markdown else "--text"
+        args = ["im", "+messages-send", "--chat-id", chat_id, "--as", "bot",
+                flag, "@" + path.replace("\\", "/")]
+        r = cli(*args)
+        ok = '"ok": true' in (r.stdout or "")
+        if not ok:
+            log("发送失败", chat_id, (r.stdout or r.stderr)[:200])
+        return ok
+    finally:
+        try:
+            os.remove(path)
+        except Exception:
+            pass
 
 
 def to_markdown(plain):
@@ -170,6 +188,12 @@ class Server:
             return
         if len(re.sub(r"\s", "", text)) < 3:
             send(chat, "问题太短了，说一下你遇到的具体情况？\n" + HELP,
+                 as_markdown=True)
+            return
+        # 「没看到 / 打不开」这类是反馈不是提问，别拿去检索（会答成一段莫名其妙的摘录）
+        if CASUAL_RE.match(text.strip()):
+            send(chat, "**刚才那条只发出了开头一行，后面的内容丢了——是我这边的排版问题，已修好。**\n\n"
+                       "再问一次就行，比如「试用期员工不合适怎么谈退」。\n\n" + HELP,
                  as_markdown=True)
             return
 
