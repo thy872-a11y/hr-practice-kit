@@ -23,3 +23,6 @@ __pycache__/
 !templates/**/*.xlsx
 员工名单*
 薪资明细*
+
+# 本机模型与索引（95MB 模型 + 12MB 向量，绝不入库）
+.models/

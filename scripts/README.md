@@ -15,6 +15,35 @@
 - 飞书多维表格：<https://my.feishu.cn/base/L28IbM0Z2ajssUsO1uWcUk5Vnvh>，视图已按 `三支柱角色 intersects COE / HRBP / SSC` 建好，点视图名即切换，不复制数据。
 - Obsidian：`99 体系文档/05 Dataview 角色视图.md`，装 Dataview 插件后三张表自动生成。
 
+## 本机离线版：不联网、不需要 key
+
+这条链路已经完全跑通，模型和索引都在本机，提问时不向任何外部服务发送文本。
+
+```bash
+# 1. 建索引（一次性，纯 CPU 约 6 分钟）
+python scripts/build_local_index.py
+
+# 2. 命令行里直接问
+python scripts/local_qa.py "业务部门要辞退试用期员工，走什么流程"
+
+# 3. 挂到飞书机器人上，让人在飞书里问
+python scripts/bot_server.py          # 或双击 start_bot.bat
+```
+
+| 文件 | 作用 |
+|---|---|
+| `build_local_index.py` | CSV → 正文 → 切块 3418 块 → ONNX 向量 → `.models/index/` |
+| `local_qa.py` | 检索模块：一句话问题 → 最相关的几块原文 + 出处 |
+| `bot_server.py` | 飞书应答服务：收消息 → 检索 → 回消息（长连接，不开端口） |
+
+需要的本机资源（不在仓库里，需自行下载）：
+
+- 模型：`BAAI/bge-small-zh-v1.5` 的 ONNX 版（约 95MB），放到 `.models/bge-small-zh-v1.5/`
+- 依赖：`numpy`、`onnxruntime`、`tokenizers`（不需要 torch，也不要 GPU）
+- 索引体积：3418 块 × 512 维 ≈ 12MB
+
+机器人在本机跑，**关掉窗口或关机就下线**，这是本方案的边界。要 7×24 在线，把 `bot_server.py` 挂到一台常开的机器上即可，代码不用改。
+
 ## 向量库 / RAG 怎么跑
 
 流程只有四步：**读 CSV → 读笔记正文 → 切块 → Embedding 后写入 Chroma**。问答时反过来：问题向量化 → 检索 top-k → 拼进 prompt → LLM 作答，答案附原文出处。
