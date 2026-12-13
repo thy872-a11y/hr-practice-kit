@@ -63,14 +63,19 @@ CLI = os.environ.get("LARK_CLI")
 CLI = CLI.split() if CLI else None
 
 
-def cli(*args, timeout=90):
+def cli(*args, timeout=90, stdin_text=None):
     global CLI
     if CLI is None:
         CLI = find_cli()
     env = dict(os.environ, MSYS_NO_PATHCONV="1")
+    kw = {}
+    if stdin_text is not None:
+        kw["input"] = stdin_text
+    else:
+        kw["stdin"] = subprocess.DEVNULL
     return subprocess.run(CLI + list(args), capture_output=True, text=True,
                           encoding="utf-8", errors="replace", env=env,
-                          timeout=timeout)
+                          timeout=timeout, **kw)
 
 
 def log(*a):
@@ -100,24 +105,16 @@ def save_state(st):
 
 
 def send(chat_id, text, as_markdown=False):
-    """发消息。正文写进临时文件再用 @file 传，避免命令行参数把换行截掉。"""
-    fd, path = tempfile.mkstemp(prefix="hrq_", suffix=".md", dir=CACHE)
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
-            f.write(text)
-        flag = "--markdown" if as_markdown else "--text"
-        args = ["im", "+messages-send", "--chat-id", chat_id, "--as", "bot",
-                flag, "@" + path.replace("\\", "/")]
-        r = cli(*args)
-        ok = '"ok": true' in (r.stdout or "")
-        if not ok:
-            log("发送失败", chat_id, (r.stdout or r.stderr)[:200])
-        return ok
-    finally:
-        try:
-            os.remove(path)
-        except Exception:
-            pass
+    """发消息。正文走 stdin（--markdown -），既不被 cmd 壳截断，也不受
+    lark-cli「@file 路径必须在当前目录下」的限制。"""
+    flag = "--markdown" if as_markdown else "--text"
+    args = ["im", "+messages-send", "--chat-id", chat_id, "--as", "bot",
+            flag, "-"]
+    r = cli(*args, stdin_text=text)
+    ok = '"ok": true' in (r.stdout or "")
+    if not ok:
+        log("发送失败", chat_id, (r.stdout or r.stderr)[:300])
+    return ok
 
 
 def to_markdown(plain):
