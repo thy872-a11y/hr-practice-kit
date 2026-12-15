@@ -6,7 +6,7 @@
 
 | 用法 | 解决什么 | 在哪 | 依赖 |
 |---|---|---|---|
-| **结构化查询** | 按模块 / 子类 / 三支柱精确筛 | 飞书多维表格（3366 行 × 7 列，COE / HRBP / SSC 三个视图）；Obsidian Dataview | 飞书账号；Dataview 插件 |
+| **结构化查询** | 按模块 / 子类 / 三支柱精确筛 | 飞书多维表格（5934 行 × 7 列，COE / HRBP / SSC 三个视图）；Obsidian Dataview | 飞书账号；Dataview 插件 |
 | **全文/关键词** | 找一句话出现在哪篇 | GitHub `index/`、本地 `grep` | 无 |
 | **语义检索 / AI 问答** | 「试用期辞退该走什么流程」这类模糊问题 | 本目录的向量库脚本（模型在本机） | Python + numpy + onnxruntime |
 
@@ -32,7 +32,7 @@ python scripts/bot_server.py          # 或双击 start_bot.bat
 
 | 文件 | 作用 |
 |---|---|
-| `build_local_index.py` | CSV → 正文 → 切块 3418 块 → ONNX 向量 → `.models/index/` |
+| `build_local_index.py` | CSV → 正文 → 切块 6094 块 → ONNX 向量 → `.models/index/` |
 | `local_qa.py` | 检索模块：一句话问题 → 最相关的几块原文 + 出处 |
 | `bot_server.py` | 飞书应答服务：收消息 → 检索 → 回消息（长连接，不开端口） |
 
@@ -40,7 +40,7 @@ python scripts/bot_server.py          # 或双击 start_bot.bat
 
 - 模型：`BAAI/bge-small-zh-v1.5` 的 ONNX 版（约 95MB），放到 `.models/bge-small-zh-v1.5/`
 - 依赖：`numpy`、`onnxruntime`、`tokenizers`（不需要 torch，也不要 GPU）
-- 索引体积：3418 块 × 512 维 ≈ 12MB
+- 索引体积：6094 块 × 512 维 ≈ 12MB
 
 机器人在本机跑，**关掉窗口或关机就下线**，这是本方案的边界。要 7×24 在线，把 `bot_server.py` 挂到一台常开的机器上即可，代码不用改。
 
@@ -55,7 +55,7 @@ pip install chromadb openai
 # 1. 空跑：不调 API、不写库，先看切块结果对不对
 python scripts/build_vector_index.py --dry-run
 
-# 2. 建索引：把 3366 篇切成块写入本地 Chroma
+# 2. 建索引：把 5934 篇切成块写入本地 Chroma
 export EMBEDDING_API_KEY='你的 key'
 export EMBEDDING_BASE_URL='https://ark.cn-beijing.volces.com/api/v3'
 export EMBEDDING_MODEL='你的 embedding 模型 ID'
@@ -86,7 +86,7 @@ python scripts/ask_hr.py --question "业务部门要辞退一个试用期员工�
 | `gen_pillar_chart.py` | 从 CSV 统计三支柱分布，生成 `assets/pillar-distribution.svg` |
 | `build_feishu_views.py` | 幂等创建飞书 COE / HRBP / SSC 筛选视图 |
 | `audit_privacy.py` | 只读扫描手机号、身份证、邮箱、姓名标签等敏感项 |
-| `build_local_index.py` | CSV → 正文 → 切块 3418 块 → 本机 ONNX 向量（已跑通） |
+| `build_local_index.py` | CSV → 正文 → 切块 6094 块 → 本机 ONNX 向量（已跑通） |
 | `local_qa.py` | 检索：一句话问题 → 最相关原文 + 出处（已跑通） |
 | `bot_server.py` | 飞书应答服务：收消息 → 检索 → 回消息（已跑通） |
 | `build_vector_index.py` | 备选：CSV → 切块 → 外部 Embedding → Chroma（未启用） |
