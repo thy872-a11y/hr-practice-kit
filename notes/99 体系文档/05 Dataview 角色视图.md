@@ -1,13 +1,11 @@
 ---
-feishu: "https://my.feishu.cn/wiki/B5I0wIoHMiOPemkvRUpcnNKNn9t"
 title: "Dataview 角色视图"
 module: M0
-pillar: [COE, HRBP, SSC]
+pillar: [COE]
 tags:
   - HR实操百科
+  - 模块/体系文档
   - 三支柱/COE
-  - 三支柱/HRBP
-  - 三支柱/SSC
 ---
 
 # Dataview 角色视图
