@@ -1,6 +1,6 @@
 ---
 title: "Dataview 角色视图"
-module: M0
+module: A
 pillar: [COE]
 tags:
   - HR实操百科
