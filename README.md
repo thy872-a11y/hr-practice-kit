@@ -36,6 +36,14 @@ A/B/C 为辅助区：A 认知与角色、B 制度与 AI 提效、C 行业案例�
 
 正文入口：[notes/README.md](notes/README.md)。在线阅读版在飞书知识库：<https://my.feishu.cn/wiki/WKZYwOX8Hibv0AkkUIPcxjhKnsg>（同一份内容的两个入口：仓库可离线读、可 fork 改；飞书可手机上翻、可评论）。
 
+### 怎么在 GitHub 上找到一篇正文
+
+5934 篇文章都在仓库里，但**不在根目录**，而是按 `notes/模块/子类/标题.md` 放在三级目录下；GitHub 网页一次只显示当前层级，所以从根目录只看得到 `templates/`、`notes/` 这些文件夹，看不到叶子文章。
+
+- **知道标题或关键词**：打开仓库页面按 `t`（Go to file），输入标题片段即可，例如 `HR面试考察`、`离职裁员`；文件名开头带 `HRBP·SSC-2`、`COE-5` 这类角色/模块标签，搜标签也能出来。
+- **按模块翻**：进 [notes/README.md](notes/README.md) 点九个模块及 39 个子类目录；或进 [全库索引](index/README.md) 点标题直达正文，每条都带飞书链接和原始出处。
+- **要搜正文内容**：GitHub 的文件搜索只匹配文件名，不搜正文；用 [data/hr-notes.csv](data/hr-notes.csv) 按一句话结论筛选，或把仓库 clone 下来 `grep -r "关键词" notes/`。
+
 ## 双维度知识体系：模块做骨架，三支柱做视图
 
 本库以**三支柱 + 六模块**作为内容骨架（A/B/C 辅助区 + 1–6 六模块），同时提供**三支柱角色索引**，便于按 COE / HRBP / SSC 的交付视角检索。三支柱是组织分工视图，**不替代**模块化知识分类。
