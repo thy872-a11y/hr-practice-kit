@@ -58,7 +58,7 @@ def load_notes():
             mod = parts[0].split("-")[0]           # M7-员工关系与离职 -> M7
             sub = parts[1].split("-")[0]
             title = re.sub(r"\.md$", "", fn)
-            title = re.sub(r"^[a-z]{2,5}\d{3,4}\s+", "", title)  # 去 ch0293 / dafei0123 / zebq0456 等前缀
+            title = re.sub(r"^(?:[A-Z]{2,}(?:·[A-Z]{2,})?-[A-C0-9]+|[a-z]{2,5}\d{3,4})\s+", "", title)  # 去旧博主代号与新三支柱·编号前缀
             idx.setdefault((mod, title), []).append(p)
     by_sub = {}
     for (m, t), ps in idx.items():
