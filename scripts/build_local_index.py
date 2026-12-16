@@ -44,7 +44,7 @@ def load_notes():
     """CSV 每一行 -> 找到对应正文。先精确配对，再同子类内做一次相似度兜底。"""
     rows = list(csv.DictReader(open(os.path.join(KIT, "data", "hr-notes.csv"),
                                     encoding="utf-8-sig")))
-    notes_root = os.path.join(KIT, "notes")
+    notes_root = os.path.join(KIT, "articles")
     idx = {}
     for dirpath, _, files in os.walk(notes_root):
         for fn in files:

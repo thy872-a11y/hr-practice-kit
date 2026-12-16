@@ -32,7 +32,7 @@ PATTERNS = {
 }
 
 TARGETS = []
-for d in ("notes", "templates", "docs", "index", "data"):
+for d in ("articles", "templates", "docs", "index", "data"):
     TARGETS.extend(glob.glob(os.path.join(ROOT, d, "**", "*"), recursive=True))
 TARGETS.append(os.path.join(ROOT, "README.md"))
 

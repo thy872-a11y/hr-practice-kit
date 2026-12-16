@@ -16,7 +16,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CSV = os.path.join(ROOT, "data", "hr-notes.csv")
-NOTES = os.path.join(ROOT, "notes")
+NOTES = os.path.join(ROOT, "articles")
 DB = os.path.join(ROOT, ".chroma")
 COLLECTION = "hr_practice_kit"
 
