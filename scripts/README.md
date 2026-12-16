@@ -55,7 +55,7 @@ pip install chromadb openai
 # 1. 空跑：不调 API、不写库，先看切块结果对不对
 python scripts/build_vector_index.py --dry-run
 
-# 2. 建索引：把 5934 篇切成块写入本地 Chroma
+# 2. 建索引：把 5934 篇切成块写入本地 ONNX 向量索引
 export EMBEDDING_API_KEY='你的 key'
 export EMBEDDING_BASE_URL='https://ark.cn-beijing.volces.com/api/v3'
 export EMBEDDING_MODEL='你的 embedding 模型 ID'
