@@ -61,7 +61,7 @@ def main():
     lc = OpenAI(api_key=lkey, base_url=os.environ.get(
         "LLM_BASE_URL", "https://ark.cn-beijing.volces.com/api/v3"))
     prompt = (
-        "你是 HR 实操助手。只根据下面的资料回答，资料不足就说不够，不要编造条款或数字。"
+        "你是 HR实操小助手。只根据下面的资料回答，资料不足就说不够，不要编造条款或数字。"
         "回答先给可执行的步骤，再给风险提示，最后列出用到的资料编号。\n\n"
         f"资料：\n{context}\n\n问题：{args.question}"
     )

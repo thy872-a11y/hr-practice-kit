@@ -19,7 +19,7 @@ CACHE = os.environ.get("HRQ_CACHE") or os.path.join(WORK, ".models")
 STATE = os.path.join(CACHE, "bot_state.json")
 LOG = os.path.join(CACHE, "bot.log")
 
-HELP = """我可以从这套 HR 实操库里找答案，共 5934 篇笔记。
+HELP = """我是 HR实操小助手，可以从这套 HR 实操库里找答案，共 5934 篇笔记。
 
 怎么问：
   直接用大白话问一句，比如「业务部门要辞退试用期员工，走什么流程」
